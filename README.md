@@ -124,7 +124,19 @@ python -m src.data_collection        # ~5 min, writes data/raw/ (optionally: exp
 ```
 
 ```bash
-python run_pipeline.py               # all stages; or e.g. --stages forecast robustness
+python run_pipeline.py --stages preprocess eda      # cleaning + exploratory analysis only
+```
+
+```bash
+python run_pipeline.py --stages embed topics temporal   # embeddings (~15 min CPU), topics, time series
+```
+
+```bash
+python run_pipeline.py --stages forecast explain errors robustness export   # experiments + dashboard files
+```
+
+```bash
+python run_pipeline.py               # or simply run every stage in order
 ```
 
 ```bash
