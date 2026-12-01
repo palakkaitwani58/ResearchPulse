@@ -1,0 +1,12 @@
+# Full research pipeline (data collection, embeddings, models, notebooks, tests)
+-r requirements.txt
+requests>=2.31
+scikit-learn>=1.5
+scipy>=1.11
+sentence-transformers>=3.0
+torch>=2.2
+matplotlib>=3.8
+seaborn>=0.13
+pytest>=8
+jupyter
+nbconvert>=7
