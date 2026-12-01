@@ -1,0 +1,11 @@
+topic,share_of_llm_papers,label,mean_sim_to_centroid_llm,mean_sim_to_centroid_all_2023_25
+19,0.28738411930673113,long-context / kv / machine reading,0.6244282,0.63221073
+28,0.10761789600967352,dialogue / dialog / dialogues,0.6144788,0.626382
+11,0.05642885933091495,relation extraction / entity relation / kg,0.6334094,0.6476498
+39,0.04554615074566707,adversarial examples / adversarial attacks / adversarial attack,0.6041601,0.67694396
+52,0.042724707779121324,neural machine / nmt / machine translation,0.6564264,0.68293077
+4,0.03788794840790004,ner / named entity / entity recognition,0.63834614,0.65235597
+22,0.03345425231761386,ethics / ethical / algorithmic bias,0.5226935,0.58592224
+38,0.03184199919387344,treebank / parser / universal dependencies,0.5441583,0.58144945
+1,0.026199113260781944,icu / electronic health / health records,0.6226309,0.63983685
+56,0.024586860137041516,hate / cyberbullying / speech detection,0.5936771,0.63775057

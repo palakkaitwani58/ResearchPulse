@@ -1,0 +1,4802 @@
+[
+ {
+  "topic": 0,
+  "label": "tts / voice conversion / ctc",
+  "keywords": [
+   "tts",
+   "voice conversion",
+   "ctc",
+   "asr",
+   "multi-speaker",
+   "diarization",
+   "naturalness",
+   "vocoder",
+   "text-to-speech",
+   "rnn-t"
+  ],
+  "n_papers": 1115,
+  "n_papers_fit_period": 557,
+  "representative_papers": [
+   {
+    "title": "BERTphone: Phonetically-aware Encoder Representations for Utterance-level Speaker and Language Recognition",
+    "year": 2020,
+    "openalex_id": "W3024182269",
+    "similarity": 0.804
+   },
+   {
+    "title": "Decoder-only Architecture for Speech Recognition with CTC Prompts and Text Data Augmentation",
+    "year": 2023,
+    "openalex_id": "W4386875055",
+    "similarity": 0.8
+   },
+   {
+    "title": "Learning Discriminative Features in Sequence Training without Requiring Framewise Labelled Data",
+    "year": 2019,
+    "openalex_id": "W2936401635",
+    "similarity": 0.798
+   },
+   {
+    "title": "On the Success and Limitations of Auxiliary Network Based Word-Level End-to-End Neural Speaker Diarization",
+    "year": 2024,
+    "openalex_id": "W4402112379",
+    "similarity": 0.798
+   },
+   {
+    "title": "Pre-Training for Spoken Language Understanding with Joint Textual and Phonetic Representation Learning",
+    "year": 2021,
+    "openalex_id": "W3153839229",
+    "similarity": 0.797
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Speech Recognition and Synthesis",
+    0.937
+   ],
+   [
+    "Emotion and Mood Recognition",
+    0.012
+   ],
+   [
+    "Speech and dialogue systems",
+    0.009
+   ]
+  ],
+  "npmi": -0.0111,
+  "stability_jaccard": 0.954,
+  "neighbors": [
+   26,
+   34,
+   19,
+   4,
+   7
+  ],
+  "neighbor_similarity": [
+   0.833,
+   0.716,
+   0.691,
+   0.684,
+   0.654
+  ]
+ },
+ {
+  "topic": 1,
+  "label": "icu / electronic health / health records",
+  "keywords": [
+   "icu",
+   "electronic health",
+   "health records",
+   "ehr",
+   "ehrs",
+   "readmission",
+   "clinical notes",
+   "intensive care",
+   "care unit",
+   "health record"
+  ],
+  "n_papers": 800,
+  "n_papers_fit_period": 254,
+  "representative_papers": [
+   {
+    "title": "Early Warning Index for Patient Deteriorations in Hospitals",
+    "year": 2025,
+    "openalex_id": "W4417474414",
+    "similarity": 0.807
+   },
+   {
+    "title": "Generic medical concept embedding and time decay for diverse patient outcome prediction tasks",
+    "year": 2022,
+    "openalex_id": "W4289783439",
+    "similarity": 0.807
+   },
+   {
+    "title": "A Comparative Analysis of Data-Driven Modelling Techniques for 30-Day Heart Failure Readmission Prediction",
+    "year": 2023,
+    "openalex_id": "W4390446784",
+    "similarity": 0.803
+   },
+   {
+    "title": "Fast and interpretable mortality risk scores for critical care patients",
+    "year": 2025,
+    "openalex_id": "W4406879452",
+    "similarity": 0.8
+   },
+   {
+    "title": "Predictive Multi-level Patient Representations from Electronic Health Records",
+    "year": 2019,
+    "openalex_id": "W3005251548",
+    "similarity": 0.796
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Machine Learning in Healthcare",
+    0.569
+   ],
+   [
+    "Explainable Artificial Intelligence (XAI)",
+    0.156
+   ],
+   [
+    "Privacy-Preserving Technologies in Data",
+    0.043
+   ]
+  ],
+  "npmi": 0.5483,
+  "stability_jaccard": 0.889,
+  "neighbors": [
+   58,
+   35,
+   3,
+   7,
+   19
+  ],
+  "neighbor_similarity": [
+   0.693,
+   0.649,
+   0.616,
+   0.605,
+   0.573
+  ]
+ },
+ {
+  "topic": 2,
+  "label": "particle swarm / pso / swarm optimization",
+  "keywords": [
+   "particle swarm",
+   "pso",
+   "swarm optimization",
+   "inertia weight",
+   "swarm optimizer",
+   "particles",
+   "optimization particle",
+   "quantum particle",
+   "swarm optimisation",
+   "adaptive particle"
+  ],
+  "n_papers": 393,
+  "n_papers_fit_period": 256,
+  "representative_papers": [
+   {
+    "title": "Guided particle swarm optimization method to solve general nonlinear optimization problems",
+    "year": 2017,
+    "openalex_id": "W2731097078",
+    "similarity": 0.858
+   },
+   {
+    "title": "Particle swarm optimization based on adaptive learning strategy",
+    "year": 2024,
+    "openalex_id": "W4404295628",
+    "similarity": 0.852
+   },
+   {
+    "title": "An Expanded Heterogeneous Particle Swarm Optimization Based on Adaptive Inertia Weight",
+    "year": 2021,
+    "openalex_id": "W3206864475",
+    "similarity": 0.85
+   },
+   {
+    "title": "A diverse versions and variations of Particle Swarm Optimization (PSO) algorithm for real world complex optimization problems",
+    "year": 2013,
+    "openalex_id": "W2186278134",
+    "similarity": 0.842
+   },
+   {
+    "title": "A Comparative Study on Different Parameter Factors and Velocity Clamping for Particle Swarm Optimisation",
+    "year": 2020,
+    "openalex_id": "W3041482619",
+    "similarity": 0.838
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Metaheuristic Optimization Algorithms Research",
+    0.921
+   ],
+   [
+    "Machine Learning and ELM",
+    0.015
+   ],
+   [
+    "Fuzzy Logic and Control Systems",
+    0.013
+   ]
+  ],
+  "npmi": 0.2579,
+  "stability_jaccard": 0.556,
+  "neighbors": [
+   25,
+   32,
+   47,
+   36,
+   29
+  ],
+  "neighbor_similarity": [
+   0.858,
+   0.731,
+   0.721,
+   0.515,
+   0.461
+  ]
+ },
+ {
+  "topic": 3,
+  "label": "credit card / card fraud / minority class",
+  "keywords": [
+   "credit card",
+   "card fraud",
+   "minority class",
+   "oversampling",
+   "imbalanced",
+   "majority class",
+   "fraudulent",
+   "undersampling",
+   "fraud detection",
+   "smote"
+  ],
+  "n_papers": 873,
+  "n_papers_fit_period": 450,
+  "representative_papers": [
+   {
+    "title": "Feature selection for high dimensional imbalanced class data based on F-measure optimization",
+    "year": 2017,
+    "openalex_id": "W2793070089",
+    "similarity": 0.777
+   },
+   {
+    "title": "Using Ensemble Technique to Improve Multiclass Classification",
+    "year": 2019,
+    "openalex_id": "W2993478493",
+    "similarity": 0.774
+   },
+   {
+    "title": "A Class Balancing Based Machine Learning Approach for Fraudulent Credit Card Transaction Detection",
+    "year": 2023,
+    "openalex_id": "W4387982713",
+    "similarity": 0.762
+   },
+   {
+    "title": "Study on Unbalanced Binary Classification with Unknown Misclassification Costs",
+    "year": 2018,
+    "openalex_id": "W2911044260",
+    "similarity": 0.762
+   },
+   {
+    "title": "Improving Credit Card Fraud Detection in Imbalanced Datasets: A Comparative Study of Machine Learning Algorithms",
+    "year": 2024,
+    "openalex_id": "W7130511318",
+    "similarity": 0.762
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Imbalanced Data Classification Techniques",
+    0.455
+   ],
+   [
+    "Machine Learning and Data Classification",
+    0.109
+   ],
+   [
+    "Metaheuristic Optimization Algorithms Research",
+    0.081
+   ]
+  ],
+  "npmi": 0.4725,
+  "stability_jaccard": 0.839,
+  "neighbors": [
+   58,
+   40,
+   13,
+   36,
+   1
+  ],
+  "neighbor_similarity": [
+   0.816,
+   0.682,
+   0.655,
+   0.627,
+   0.616
+  ]
+ },
+ {
+  "topic": 4,
+  "label": "ner / named entity / entity recognition",
+  "keywords": [
+   "ner",
+   "named entity",
+   "entity recognition",
+   "chinese word",
+   "chinese named",
+   "word segmentation",
+   "subword",
+   "crf",
+   "nepali",
+   "pos tagging"
+  ],
+  "n_papers": 692,
+  "n_papers_fit_period": 309,
+  "representative_papers": [
+   {
+    "title": "Chinese NER enhanced based on different scale pre-training models",
+    "year": 2024,
+    "openalex_id": "W4392583676",
+    "similarity": 0.812
+   },
+   {
+    "title": "Named Entity Recognition Modeling for the Thai Language from a Disjointedly Labeled Corpus",
+    "year": 2018,
+    "openalex_id": "W2900540263",
+    "similarity": 0.809
+   },
+   {
+    "title": "Research on Named Entity Recognition Method Based on Improved LSTM-CRF Model",
+    "year": 2021,
+    "openalex_id": "W3203452216",
+    "similarity": 0.808
+   },
+   {
+    "title": "Enhanced Meta-Learning for Cross-Lingual Named Entity Recognition with Minimal Resources",
+    "year": 2020,
+    "openalex_id": "W2997124358",
+    "similarity": 0.808
+   },
+   {
+    "title": "Multilingual is not enough: BERT for Finnish",
+    "year": 2019,
+    "openalex_id": "W2995647371",
+    "similarity": 0.803
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Topic Modeling",
+    0.504
+   ],
+   [
+    "Natural Language Processing Techniques",
+    0.316
+   ],
+   [
+    "Speech Recognition and Synthesis",
+    0.052
+   ]
+  ],
+  "npmi": 0.054,
+  "stability_jaccard": 0.117,
+  "neighbors": [
+   19,
+   38,
+   52,
+   41,
+   11
+  ],
+  "neighbor_similarity": [
+   0.859,
+   0.833,
+   0.83,
+   0.824,
+   0.787
+  ]
+ },
+ {
+  "topic": 5,
+  "label": "causal discovery / causal structure / causal inference",
+  "keywords": [
+   "causal discovery",
+   "causal structure",
+   "causal inference",
+   "bayesian networks",
+   "conditional independence",
+   "causal graphs",
+   "causal graph",
+   "dags",
+   "causal relationships",
+   "causality"
+  ],
+  "n_papers": 404,
+  "n_papers_fit_period": 233,
+  "representative_papers": [
+   {
+    "title": "Variational Causal Networks: Approximate Bayesian Inference over Causal Structures",
+    "year": 2021,
+    "openalex_id": "W3175260249",
+    "similarity": 0.814
+   },
+   {
+    "title": "On the modeling of causal belief networks",
+    "year": 2013,
+    "openalex_id": "W1965887647",
+    "similarity": 0.761
+   },
+   {
+    "title": "Optimizing Causal Interventions in Hybrid Bayesian Networks: A Discretization, Knowledge Compilation, and Heuristic Optimization Approach",
+    "year": 2024,
+    "openalex_id": "W4406068069",
+    "similarity": 0.752
+   },
+   {
+    "title": "Bayesian Maximal Information Coefficient (BMIC) to Discover Causal Correlations from Large Dataset in Random System",
+    "year": 2021,
+    "openalex_id": "W3143391605",
+    "similarity": 0.747
+   },
+   {
+    "title": "Attribution Projection Calculus: A Novel Framework for Causal Inference in Bayesian Networks",
+    "year": 2025,
+    "openalex_id": "W4417300353",
+    "similarity": 0.747
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Bayesian Modeling and Causal Inference",
+    0.819
+   ],
+   [
+    "Explainable Artificial Intelligence (XAI)",
+    0.052
+   ],
+   [
+    "Topic Modeling",
+    0.017
+   ]
+  ],
+  "npmi": 0.4301,
+  "stability_jaccard": 0.543,
+  "neighbors": [
+   55,
+   58,
+   16,
+   23,
+   46
+  ],
+  "neighbor_similarity": [
+   0.683,
+   0.581,
+   0.569,
+   0.558,
+   0.558
+  ]
+ },
+ {
+  "topic": 6,
+  "label": "photonic / reservoir / neuromorphic",
+  "keywords": [
+   "photonic",
+   "reservoir",
+   "neuromorphic",
+   "diffractive",
+   "optical",
+   "photonics",
+   "synaptic",
+   "spiking",
+   "optoelectronic",
+   "all-optical"
+  ],
+  "n_papers": 817,
+  "n_papers_fit_period": 342,
+  "representative_papers": [
+   {
+    "title": "Exploring a Basis Set of Intrinsic Functions Underlying Neural Computation by Symbolically Programming Recurrent Neural Networks.",
+    "year": 2023,
+    "openalex_id": "W4386469637",
+    "similarity": 0.769
+   },
+   {
+    "title": "Perceptron Theory Can Predict the Accuracy of Neural Networks",
+    "year": 2023,
+    "openalex_id": "W4319302948",
+    "similarity": 0.763
+   },
+   {
+    "title": "Nonlinear reconfiguration of network edges, topology and information content during an artificial learning task",
+    "year": 2021,
+    "openalex_id": "W3216194654",
+    "similarity": 0.756
+   },
+   {
+    "title": "Synthesizing the preferred inputs for neurons in neural networks via deep generator networks",
+    "year": 2016,
+    "openalex_id": "W2418098761",
+    "similarity": 0.741
+   },
+   {
+    "title": "Neural Networks",
+    "year": 2024,
+    "openalex_id": "W7215306005",
+    "similarity": 0.741
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Neural Networks and Reservoir Computing",
+    0.357
+   ],
+   [
+    "Neural Networks and Applications",
+    0.354
+   ],
+   [
+    "Cognitive Computing and Networks",
+    0.042
+   ]
+  ],
+  "npmi": 0.4394,
+  "stability_jaccard": 0.448,
+  "neighbors": [
+   36,
+   33,
+   7,
+   21,
+   49
+  ],
+  "neighbor_similarity": [
+   0.753,
+   0.657,
+   0.653,
+   0.587,
+   0.581
+  ]
+ },
+ {
+  "topic": 7,
+  "label": "semantic segmentation / unsupervised domain / uda",
+  "keywords": [
+   "semantic segmentation",
+   "unsupervised domain",
+   "uda",
+   "domain adaptation",
+   "few-shot classification",
+   "few-shot image",
+   "source domain",
+   "target domains",
+   "domain shift",
+   "target domain"
+  ],
+  "n_papers": 1678,
+  "n_papers_fit_period": 564,
+  "representative_papers": [
+   {
+    "title": "Generatively Inferential Co-Training for Unsupervised Domain Adaptation",
+    "year": 2019,
+    "openalex_id": "W3001387309",
+    "similarity": 0.8
+   },
+   {
+    "title": "Meta-Learning to Detect Rare Objects",
+    "year": 2019,
+    "openalex_id": "W3009213340",
+    "similarity": 0.8
+   },
+   {
+    "title": "Beyond Sharing Weights for Deep Domain Adaptation",
+    "year": 2018,
+    "openalex_id": "W2312004824",
+    "similarity": 0.8
+   },
+   {
+    "title": "Improving Augmentation Efficiency for Few-Shot Learning",
+    "year": 2022,
+    "openalex_id": "W4211212836",
+    "similarity": 0.799
+   },
+   {
+    "title": "Depth Augmented Networks with Optimal Fine-tuning.",
+    "year": 2019,
+    "openalex_id": "W2923404406",
+    "similarity": 0.795
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Domain Adaptation and Few-Shot Learning",
+    0.549
+   ],
+   [
+    "Explainable Artificial Intelligence (XAI)",
+    0.094
+   ],
+   [
+    "Machine Learning and Data Classification",
+    0.051
+   ]
+  ],
+  "npmi": 0.2431,
+  "stability_jaccard": 0.588,
+  "neighbors": [
+   58,
+   39,
+   35,
+   33,
+   19
+  ],
+  "neighbor_similarity": [
+   0.819,
+   0.766,
+   0.736,
+   0.705,
+   0.7
+  ]
+ },
+ {
+  "topic": 8,
+  "label": "e-voting / voters / voter",
+  "keywords": [
+   "e-voting",
+   "voters",
+   "voter",
+   "ballot",
+   "voting",
+   "vote",
+   "elections",
+   "votes",
+   "electoral",
+   "election"
+  ],
+  "n_papers": 99,
+  "n_papers_fit_period": 55,
+  "representative_papers": [
+   {
+    "title": "On the Development of Electronic Voting: A Survey",
+    "year": 2013,
+    "openalex_id": "W2117939396",
+    "similarity": 0.927
+   },
+   {
+    "title": "Online Voting System with Reliable Voter Authentication Protocols",
+    "year": 2018,
+    "openalex_id": "W2885529946",
+    "similarity": 0.883
+   },
+   {
+    "title": "Electronic Voting Machine",
+    "year": 2020,
+    "openalex_id": "W3036039629",
+    "similarity": 0.876
+   },
+   {
+    "title": "ONLINE VOTING SYSTEM USING AES ALGORITHM",
+    "year": 2020,
+    "openalex_id": "W3014613607",
+    "similarity": 0.867
+   },
+   {
+    "title": "vVote: A Verifiable Voting System",
+    "year": 2015,
+    "openalex_id": "W2131043268",
+    "similarity": 0.86
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Internet Traffic Analysis and Secure E-voting",
+    0.98
+   ],
+   [
+    "Ethics and Social Impacts of AI",
+    0.01
+   ],
+   [
+    "Hate Speech and Cyberbullying Detection",
+    0.01
+   ]
+  ],
+  "npmi": 0.6962,
+  "stability_jaccard": 0.598,
+  "neighbors": [
+   44,
+   31,
+   22,
+   43,
+   27
+  ],
+  "neighbor_similarity": [
+   0.474,
+   0.434,
+   0.387,
+   0.32,
+   0.299
+  ]
+ },
+ {
+  "topic": 9,
+  "label": "text summarization / extractive / summaries",
+  "keywords": [
+   "text summarization",
+   "extractive",
+   "summaries",
+   "abstractive",
+   "multi-document",
+   "summarisation",
+   "document summarization",
+   "topic modeling",
+   "automatic text",
+   "summary"
+  ],
+  "n_papers": 501,
+  "n_papers_fit_period": 292,
+  "representative_papers": [
+   {
+    "title": "A Brief Note on DocumentSummarization",
+    "year": 2020,
+    "openalex_id": "W3046734836",
+    "similarity": 0.844
+   },
+   {
+    "title": "Learning to Predict the Need of Summarization on News Articles",
+    "year": 2013,
+    "openalex_id": "W2085627679",
+    "similarity": 0.817
+   },
+   {
+    "title": "Text Summarization using NLP Technique",
+    "year": 2022,
+    "openalex_id": "W4312305214",
+    "similarity": 0.814
+   },
+   {
+    "title": "Book Summarization using NLP",
+    "year": 2023,
+    "openalex_id": "W4364357729",
+    "similarity": 0.807
+   },
+   {
+    "title": "Automatic Text Summarization Using Gensim Word2Vec and K-Means Clustering Algorithm",
+    "year": 2020,
+    "openalex_id": "W3095272313",
+    "similarity": 0.799
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Topic Modeling",
+    0.453
+   ],
+   [
+    "Advanced Text Analysis Techniques",
+    0.399
+   ],
+   [
+    "Sentiment Analysis and Opinion Mining",
+    0.044
+   ]
+  ],
+  "npmi": 0.3649,
+  "stability_jaccard": 0.473,
+  "neighbors": [
+   40,
+   41,
+   11,
+   19,
+   4
+  ],
+  "neighbor_similarity": [
+   0.794,
+   0.771,
+   0.754,
+   0.712,
+   0.708
+  ]
+ },
+ {
+  "topic": 10,
+  "label": "seismic / modulation / earthquakes",
+  "keywords": [
+   "seismic",
+   "modulation",
+   "earthquakes",
+   "earthquake",
+   "radio",
+   "amc",
+   "seismological",
+   "seismicity",
+   "microseismic",
+   "snr"
+  ],
+  "n_papers": 562,
+  "n_papers_fit_period": 261,
+  "representative_papers": [
+   {
+    "title": "High-Accuracy Discrimination of Blasts and Earthquakes Using Neural Networks With Multiwindow Spectral Data",
+    "year": 2020,
+    "openalex_id": "W3011256841",
+    "similarity": 0.708
+   },
+   {
+    "title": "Magnitude threshold reducing for a network of close located Mobile stations",
+    "year": 2014,
+    "openalex_id": "W2327318916",
+    "similarity": 0.702
+   },
+   {
+    "title": "Research on Seismic Signal Analysis Based on Machine Learning",
+    "year": 2022,
+    "openalex_id": "W4292693582",
+    "similarity": 0.699
+   },
+   {
+    "title": "Signal Modulation Recognition System Based on Different Signal Noise Rate Using Artificial Intelligent Approach",
+    "year": 2022,
+    "openalex_id": "W4313437701",
+    "similarity": 0.694
+   },
+   {
+    "title": "Most complicated lock pattern-based seismological signal framework for automated earthquake detection",
+    "year": 2023,
+    "openalex_id": "W4365504806",
+    "similarity": 0.688
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Wireless Signal Modulation Classification",
+    0.527
+   ],
+   [
+    "Seismology and Earthquake Studies",
+    0.383
+   ],
+   [
+    "Internet Traffic Analysis and Secure E-voting",
+    0.012
+   ]
+  ],
+  "npmi": -0.0315,
+  "stability_jaccard": 0.524,
+  "neighbors": [
+   13,
+   36,
+   3,
+   26,
+   31
+  ],
+  "neighbor_similarity": [
+   0.542,
+   0.529,
+   0.519,
+   0.471,
+   0.453
+  ]
+ },
+ {
+  "topic": 11,
+  "label": "relation extraction / entity relation / kg",
+  "keywords": [
+   "relation extraction",
+   "entity relation",
+   "kg",
+   "entity alignment",
+   "entity linking",
+   "graph completion",
+   "kgs",
+   "entities relations",
+   "knowledge graph",
+   "knowledge graphs"
+  ],
+  "n_papers": 734,
+  "n_papers_fit_period": 305,
+  "representative_papers": [
+   {
+    "title": "Entity Prediction in Knowledge Graphs with Joint Embeddings",
+    "year": 2021,
+    "openalex_id": "W3170164976",
+    "similarity": 0.816
+   },
+   {
+    "title": "Constructing text-centric knowledge graphs based on deep learning: a focus on named entity recognition and relation extraction",
+    "year": 2025,
+    "openalex_id": "W4411412654",
+    "similarity": 0.805
+   },
+   {
+    "title": "Human-in-the-loop Entity Set Expansion using Knowledge Graphs",
+    "year": 2025,
+    "openalex_id": "W7239593004",
+    "similarity": 0.8
+   },
+   {
+    "title": "Discovering Fine-Grained Semantics in Knowledge Graph Relations",
+    "year": 2022,
+    "openalex_id": "W4306317453",
+    "similarity": 0.8
+   },
+   {
+    "title": "Mining evidences for named entity disambiguation",
+    "year": 2013,
+    "openalex_id": "W2112497803",
+    "similarity": 0.795
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Topic Modeling",
+    0.549
+   ],
+   [
+    "Advanced Graph Neural Networks",
+    0.189
+   ],
+   [
+    "Semantic Web and Ontologies",
+    0.121
+   ]
+  ],
+  "npmi": 0.3213,
+  "stability_jaccard": 0.445,
+  "neighbors": [
+   41,
+   19,
+   4,
+   42,
+   9
+  ],
+  "neighbor_similarity": [
+   0.83,
+   0.787,
+   0.787,
+   0.758,
+   0.754
+  ]
+ },
+ {
+  "topic": 12,
+  "label": "multi-view clustering / subspace clustering / spectral clustering",
+  "keywords": [
+   "multi-view clustering",
+   "subspace clustering",
+   "spectral clustering",
+   "incomplete multi-view",
+   "multiview",
+   "affinity",
+   "self-representation",
+   "clusterings",
+   "ssc",
+   "clustering multi-view"
+  ],
+  "n_papers": 458,
+  "n_papers_fit_period": 274,
+  "representative_papers": [
+   {
+    "title": "A divide-and-conquer framework for large-scale subspace clustering",
+    "year": 2016,
+    "openalex_id": "W2593868267",
+    "similarity": 0.803
+   },
+   {
+    "title": "Robust Spectral Clustering via Matrix Aggregation",
+    "year": 2018,
+    "openalex_id": "W2889799812",
+    "similarity": 0.798
+   },
+   {
+    "title": "Integrating Subspace Correlations and Local Similarity: A Novel Approach to Spectral Clustering",
+    "year": 2024,
+    "openalex_id": "W4401114289",
+    "similarity": 0.798
+   },
+   {
+    "title": "Co-spectral clustering based density peak",
+    "year": 2015,
+    "openalex_id": "W2287240295",
+    "similarity": 0.79
+   },
+   {
+    "title": "Adaptive Manifold Regularized Matrix Factorization for Data Clustering",
+    "year": 2017,
+    "openalex_id": "W2740503509",
+    "similarity": 0.79
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Advanced Clustering Algorithms Research",
+    0.755
+   ],
+   [
+    "Bayesian Methods and Mixture Models",
+    0.076
+   ],
+   [
+    "Stochastic Gradient Optimization Techniques",
+    0.033
+   ]
+  ],
+  "npmi": -0.045,
+  "stability_jaccard": 0.52,
+  "neighbors": [
+   29,
+   16,
+   55,
+   58,
+   13
+  ],
+  "neighbor_similarity": [
+   0.813,
+   0.633,
+   0.617,
+   0.616,
+   0.59
+  ]
+ },
+ {
+  "topic": 13,
+  "label": "anomaly / outlier detection / anomalies",
+  "keywords": [
+   "anomaly",
+   "outlier detection",
+   "anomalies",
+   "anomalous",
+   "isolation forest",
+   "abnormal",
+   "local outlier",
+   "outlier factor",
+   "video surveillance",
+   "detection multivariate"
+  ],
+  "n_papers": 708,
+  "n_papers_fit_period": 307,
+  "representative_papers": [
+   {
+    "title": "Model-free detection of unique events in time series",
+    "year": 2022,
+    "openalex_id": "W4205093834",
+    "similarity": 0.817
+   },
+   {
+    "title": "ENNG-Mix: Enhanced Semi-Supervised Anomaly Detection with Pseudo-Anomaly Generation",
+    "year": 2024,
+    "openalex_id": "W4404294409",
+    "similarity": 0.809
+   },
+   {
+    "title": "Anomaly Detection with Unknown Anomalies: Application to Maritime Machinery",
+    "year": 2021,
+    "openalex_id": "W3208839968",
+    "similarity": 0.805
+   },
+   {
+    "title": "Online Multivariate Anomaly Detection and Localization for High-Dimensional Settings",
+    "year": 2022,
+    "openalex_id": "W2944868848",
+    "similarity": 0.803
+   },
+   {
+    "title": "Anomaly detection in time series: a comprehensive evaluation",
+    "year": 2022,
+    "openalex_id": "W4288057688",
+    "similarity": 0.797
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Anomaly Detection Techniques and Applications",
+    0.838
+   ],
+   [
+    "Imbalanced Data Classification Techniques",
+    0.058
+   ],
+   [
+    "Data Stream Mining Techniques",
+    0.03
+   ]
+  ],
+  "npmi": 0.2955,
+  "stability_jaccard": 0.931,
+  "neighbors": [
+   3,
+   58,
+   12,
+   10,
+   7
+  ],
+  "neighbor_similarity": [
+   0.655,
+   0.613,
+   0.59,
+   0.542,
+   0.538
+  ]
+ },
+ {
+  "topic": 14,
+  "label": "multimodal sentiment / aspect-level / absa",
+  "keywords": [
+   "multimodal sentiment",
+   "aspect-level",
+   "absa",
+   "sarcasm",
+   "aspect-based sentiment",
+   "sentiment classification",
+   "sentiment polarity",
+   "deep sentiment",
+   "financial sentiment",
+   "cross-domain sentiment"
+  ],
+  "n_papers": 838,
+  "n_papers_fit_period": 308,
+  "representative_papers": [
+   {
+    "title": "Deep learning based SentiNet architecture with hyperparameter optimization for sentiment analysis of customer reviews",
+    "year": 2025,
+    "openalex_id": "W4415025396",
+    "similarity": 0.862
+   },
+   {
+    "title": "Sentiment Analysis of Movie Reviews Using DistilBERT",
+    "year": 2025,
+    "openalex_id": "W7130696155",
+    "similarity": 0.862
+   },
+   {
+    "title": "Sentiment Lexical-Augmented Convolutional Neural Networks for Sentiment Analysis",
+    "year": 2017,
+    "openalex_id": "W2742267513",
+    "similarity": 0.852
+   },
+   {
+    "title": "Deep Learning CNN\u2013LSTM Hybrid Approachfor Arabic Sentiment Analysis Using WordEmbedding Models",
+    "year": 2025,
+    "openalex_id": "W4407192435",
+    "similarity": 0.851
+   },
+   {
+    "title": "Employing Attention-based BERT-BiRNN-CNN for Twitter Sentiment Analysis A Sentiment Analysis and Deep Neural Networks Approach",
+    "year": 2025,
+    "openalex_id": "W4410608995",
+    "similarity": 0.846
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Sentiment Analysis and Opinion Mining",
+    0.811
+   ],
+   [
+    "Topic Modeling",
+    0.067
+   ],
+   [
+    "Text and Document Classification Technologies",
+    0.057
+   ]
+  ],
+  "npmi": -0.2699,
+  "stability_jaccard": 0.758,
+  "neighbors": [
+   18,
+   19,
+   48,
+   4,
+   56
+  ],
+  "neighbor_similarity": [
+   0.82,
+   0.802,
+   0.791,
+   0.774,
+   0.747
+  ]
+ },
+ {
+  "topic": 15,
+  "label": "pid / fuzzy controller / logic controller",
+  "keywords": [
+   "pid",
+   "fuzzy controller",
+   "logic controller",
+   "flc",
+   "fuzzy control",
+   "overshoot",
+   "dc motor",
+   "fuzzy controllers",
+   "servo",
+   "logic control"
+  ],
+  "n_papers": 311,
+  "n_papers_fit_period": 224,
+  "representative_papers": [
+   {
+    "title": "The Study of Numerical Simulation Based on Fuzzy PID Controller",
+    "year": 2023,
+    "openalex_id": "W4387884075",
+    "similarity": 0.831
+   },
+   {
+    "title": "Gain-Scheduling Fuzzy PI Controller for a Two Tank System",
+    "year": 2025,
+    "openalex_id": "W4413321363",
+    "similarity": 0.795
+   },
+   {
+    "title": "Synthesis Algorithm for Fuzzy-logic Controllers",
+    "year": 2020,
+    "openalex_id": "W3115207389",
+    "similarity": 0.79
+   },
+   {
+    "title": "Implementation of a Direct Fuzzy Controller Applied to a Helicopter with one Degree of Freedom",
+    "year": 2019,
+    "openalex_id": "W3005303705",
+    "similarity": 0.786
+   },
+   {
+    "title": "FEATURES OF FUZZY CONTROL ALGORITHM IMPLEMENTATION BASED ON PROGRAMMABLE LOGIC CONTROLLERS",
+    "year": 2022,
+    "openalex_id": "W4226337040",
+    "similarity": 0.779
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Fuzzy Logic and Control Systems",
+    0.92
+   ],
+   [
+    "Metaheuristic Optimization Algorithms Research",
+    0.029
+   ],
+   [
+    "Artificial Immune Systems Applications",
+    0.013
+   ]
+  ],
+  "npmi": 0.4802,
+  "stability_jaccard": 0.77,
+  "neighbors": [
+   54,
+   36,
+   2,
+   25,
+   51
+  ],
+  "neighbor_similarity": [
+   0.724,
+   0.498,
+   0.455,
+   0.452,
+   0.398
+  ]
+ },
+ {
+  "topic": 16,
+  "label": "gnns / graph neural / node classification",
+  "keywords": [
+   "gnns",
+   "graph neural",
+   "node classification",
+   "gnn",
+   "node embeddings",
+   "network embedding",
+   "graph classification",
+   "graph-structured",
+   "hypergraph",
+   "graph representation"
+  ],
+  "n_papers": 803,
+  "n_papers_fit_period": 274,
+  "representative_papers": [
+   {
+    "title": "Deep Learning on Attributed Graphs: A Journey from Graphs to Their Embeddings and Back",
+    "year": 2019,
+    "openalex_id": "W2911591567",
+    "similarity": 0.844
+   },
+   {
+    "title": "The Impact of Global Structural Information in Graph Neural Networks Applications",
+    "year": 2022,
+    "openalex_id": "W4206233047",
+    "similarity": 0.829
+   },
+   {
+    "title": "Graph Machine Learning in the Era of Large Language Models (LLMs)",
+    "year": 2025,
+    "openalex_id": "W4410120638",
+    "similarity": 0.827
+   },
+   {
+    "title": "On the Interpretability and Evaluation of Graph Representation Learning",
+    "year": 2019,
+    "openalex_id": "W2979535968",
+    "similarity": 0.825
+   },
+   {
+    "title": "Exploring Structure-Adaptive Graph Learning for Robust Semi-Supervised Classification",
+    "year": 2020,
+    "openalex_id": "W3035467734",
+    "similarity": 0.824
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Advanced Graph Neural Networks",
+    0.823
+   ],
+   [
+    "Explainable Artificial Intelligence (XAI)",
+    0.027
+   ],
+   [
+    "Privacy-Preserving Technologies in Data",
+    0.024
+   ]
+  ],
+  "npmi": 0.3477,
+  "stability_jaccard": 0.84,
+  "neighbors": [
+   7,
+   12,
+   11,
+   58,
+   19
+  ],
+  "neighbor_similarity": [
+   0.696,
+   0.633,
+   0.631,
+   0.625,
+   0.583
+  ]
+ },
+ {
+  "topic": 17,
+  "label": "mammogram / tissue / mammograms",
+  "keywords": [
+   "mammogram",
+   "tissue",
+   "mammograms",
+   "biopsy",
+   "radiologists",
+   "glcm",
+   "breast",
+   "mammography",
+   "slides",
+   "computer aided"
+  ],
+  "n_papers": 551,
+  "n_papers_fit_period": 319,
+  "representative_papers": [
+   {
+    "title": "Texture Analysis of Mammogram Using Histogram of Oriented Gradients Method",
+    "year": 2020,
+    "openalex_id": "W3048686109",
+    "similarity": 0.802
+   },
+   {
+    "title": "Study of Computerized Segmentation & Classification Techniques: An Application to Histopathological Imagery",
+    "year": 2019,
+    "openalex_id": "W2999519228",
+    "similarity": 0.796
+   },
+   {
+    "title": "Breast cancer diagnosis based on support vector machine techniques",
+    "year": 2023,
+    "openalex_id": "W4386266736",
+    "similarity": 0.793
+   },
+   {
+    "title": "Mammogram Classification Using Gray-Level Co-occurrence Matrix for Diagnosis of Breast Cancer",
+    "year": 2016,
+    "openalex_id": "W2623612641",
+    "similarity": 0.793
+   },
+   {
+    "title": "An Automatic Mass Detection System in Mammograms Based on Complex Texture Features",
+    "year": 2013,
+    "openalex_id": "W1996591481",
+    "similarity": 0.79
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "AI in cancer detection",
+    0.911
+   ],
+   [
+    "Computer Science and Engineering",
+    0.045
+   ],
+   [
+    "Metaheuristic Optimization Algorithms Research",
+    0.013
+   ]
+  ],
+  "npmi": 0.3626,
+  "stability_jaccard": 0.733,
+  "neighbors": [
+   35,
+   3,
+   1,
+   59,
+   29
+  ],
+  "neighbor_similarity": [
+   0.787,
+   0.524,
+   0.481,
+   0.444,
+   0.423
+  ]
+ },
+ {
+  "topic": 18,
+  "label": "sentiment twitter / twitter sentiment / public sentiment",
+  "keywords": [
+   "sentiment twitter",
+   "twitter sentiment",
+   "public sentiment",
+   "public opinion",
+   "sentiments",
+   "tweets",
+   "vaccine",
+   "media sentiment",
+   "sentiment social",
+   "vaccines"
+  ],
+  "n_papers": 837,
+  "n_papers_fit_period": 434,
+  "representative_papers": [
+   {
+    "title": "Improvised Sentiment Analysis using One Hot Encoder and N-grams",
+    "year": 2021,
+    "openalex_id": "W3196475886",
+    "similarity": 0.877
+   },
+   {
+    "title": "Analysis of sentiments & polarity computation of opinions",
+    "year": 2017,
+    "openalex_id": "W2799242416",
+    "similarity": 0.877
+   },
+   {
+    "title": "Techniques for sentiment analysis of Twitter data: A comprehensive survey",
+    "year": 2016,
+    "openalex_id": "W2573312618",
+    "similarity": 0.872
+   },
+   {
+    "title": "A comparative study on methods of sentiment analysis in tweets",
+    "year": 2018,
+    "openalex_id": "W4403584602",
+    "similarity": 0.866
+   },
+   {
+    "title": "Comparative Study of different Machine Learning Algorithms to Analyze Sentiments with a Case Study of Two Person's Microblogs on Twitter",
+    "year": 2022,
+    "openalex_id": "W4379932966",
+    "similarity": 0.865
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Sentiment Analysis and Opinion Mining",
+    0.965
+   ],
+   [
+    "Text and Document Classification Technologies",
+    0.014
+   ],
+   [
+    "Emotion and Mood Recognition",
+    0.004
+   ]
+  ],
+  "npmi": 0.3818,
+  "stability_jaccard": 0.375,
+  "neighbors": [
+   48,
+   56,
+   14,
+   40,
+   9
+  ],
+  "neighbor_similarity": [
+   0.874,
+   0.845,
+   0.82,
+   0.72,
+   0.673
+  ]
+ },
+ {
+  "topic": 19,
+  "label": "long-context / kv / machine reading",
+  "keywords": [
+   "long-context",
+   "kv",
+   "machine reading",
+   "qa",
+   "long context",
+   "icl",
+   "language inference",
+   "reading comprehension",
+   "answer selection",
+   "slot filling"
+  ],
+  "n_papers": 1982,
+  "n_papers_fit_period": 615,
+  "representative_papers": [
+   {
+    "title": "Weaver: Deep Co-Encoding of Questions and Documents for Machine Reading",
+    "year": 2018,
+    "openalex_id": "W2798681242",
+    "similarity": 0.816
+   },
+   {
+    "title": "DoT: An efficient Double Transformer for NLP tasks with tables",
+    "year": 2021,
+    "openalex_id": "W3170237997",
+    "similarity": 0.813
+   },
+   {
+    "title": "Learning Easily Updated General Purpose Text Representations with Adaptable Task-Specific Prefixes",
+    "year": 2023,
+    "openalex_id": "W4378170127",
+    "similarity": 0.809
+   },
+   {
+    "title": "Improving on Q & A Recurrent Neural Networks Using Noun-Tagging",
+    "year": 2018,
+    "openalex_id": "W2884087663",
+    "similarity": 0.801
+   },
+   {
+    "title": "Higher-order Lexical Semantic Models for Non-factoid Answer Reranking",
+    "year": 2015,
+    "openalex_id": "W2125444198",
+    "similarity": 0.798
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Topic Modeling",
+    0.635
+   ],
+   [
+    "Natural Language Processing Techniques",
+    0.11
+   ],
+   [
+    "Explainable Artificial Intelligence (XAI)",
+    0.053
+   ]
+  ],
+  "npmi": -0.366,
+  "stability_jaccard": 0.649,
+  "neighbors": [
+   4,
+   14,
+   11,
+   52,
+   41
+  ],
+  "neighbor_similarity": [
+   0.859,
+   0.802,
+   0.787,
+   0.786,
+   0.774
+  ]
+ },
+ {
+  "topic": 20,
+  "label": "multi-target tracking / clutter / hypothesis density",
+  "keywords": [
+   "multi-target tracking",
+   "clutter",
+   "hypothesis density",
+   "probability hypothesis",
+   "target tracking",
+   "multitarget",
+   "radar",
+   "mtt",
+   "random finite",
+   "target motion"
+  ],
+  "n_papers": 425,
+  "n_papers_fit_period": 292,
+  "representative_papers": [
+   {
+    "title": "A Multi-Sensor Multi-Target Tracker Based on Labeled MS-CPHD Filter",
+    "year": 2021,
+    "openalex_id": "W4200130606",
+    "similarity": 0.817
+   },
+   {
+    "title": "Sensor Systems for an Improved Track Fusion Algorithm to Optimize the Design of Target Precision Tracking",
+    "year": 2015,
+    "openalex_id": "W1977886952",
+    "similarity": 0.806
+   },
+   {
+    "title": "Smoothing Linear Multi-Target Tracking Using Integrated Track Splitting Filter",
+    "year": 2022,
+    "openalex_id": "W4221135862",
+    "similarity": 0.804
+   },
+   {
+    "title": "Multitarget Filtering With Linearized Complexity",
+    "year": 2018,
+    "openalex_id": "W2888877042",
+    "similarity": 0.791
+   },
+   {
+    "title": "Target visibility for multiple maneuvering target tracking",
+    "year": 2015,
+    "openalex_id": "W263760506",
+    "similarity": 0.786
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Target Tracking and Data Fusion in Sensor Networks",
+    0.988
+   ],
+   [
+    "Metaheuristic Optimization Algorithms Research",
+    0.005
+   ],
+   [
+    "Bayesian Methods and Mixture Models",
+    0.002
+   ]
+  ],
+  "npmi": 0.3514,
+  "stability_jaccard": 0.972,
+  "neighbors": [
+   24,
+   55,
+   10,
+   50,
+   21
+  ],
+  "neighbor_similarity": [
+   0.772,
+   0.436,
+   0.42,
+   0.381,
+   0.379
+  ]
+ },
+ {
+  "topic": 21,
+  "label": "sim-to-real / obstacle avoidance / robotic manipulation",
+  "keywords": [
+   "sim-to-real",
+   "obstacle avoidance",
+   "robotic manipulation",
+   "autonomous navigation",
+   "deep reinforcement",
+   "motion planning",
+   "imitation",
+   "demonstrations",
+   "robot navigation",
+   "drl"
+  ],
+  "n_papers": 715,
+  "n_papers_fit_period": 301,
+  "representative_papers": [
+   {
+    "title": "Fast and Robust Training and Deployment of Deep Reinforcement Learning Based Navigation Policy",
+    "year": 2023,
+    "openalex_id": "W4388856104",
+    "similarity": 0.846
+   },
+   {
+    "title": "Autonomous Navigation of Robots: Optimization with DQN",
+    "year": 2023,
+    "openalex_id": "W4380989850",
+    "similarity": 0.82
+   },
+   {
+    "title": "SERL: A Software Suite for Sample-Efficient Robotic Reinforcement Learning",
+    "year": 2024,
+    "openalex_id": "W4401416214",
+    "similarity": 0.816
+   },
+   {
+    "title": "Towards real-world navigation with deep differentiable planners",
+    "year": 2022,
+    "openalex_id": "W4313014226",
+    "similarity": 0.805
+   },
+   {
+    "title": "A Data-Efficient Framework for Training and Sim-to-Real Transfer of Navigation Policies",
+    "year": 2019,
+    "openalex_id": "W2897205373",
+    "similarity": 0.803
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Reinforcement Learning in Robotics",
+    0.86
+   ],
+   [
+    "AI-based Problem Solving and Planning",
+    0.038
+   ],
+   [
+    "Evolutionary Algorithms and Applications",
+    0.025
+   ]
+  ],
+  "npmi": 0.2089,
+  "stability_jaccard": 0.834,
+  "neighbors": [
+   49,
+   50,
+   53,
+   6,
+   7
+  ],
+  "neighbor_similarity": [
+   0.864,
+   0.728,
+   0.59,
+   0.587,
+   0.542
+  ]
+ },
+ {
+  "topic": 22,
+  "label": "ethics / ethical / algorithmic bias",
+  "keywords": [
+   "ethics",
+   "ethical",
+   "algorithmic bias",
+   "moral",
+   "responsible ai",
+   "justice",
+   "accountability",
+   "responsibility",
+   "ethically",
+   "human rights"
+  ],
+  "n_papers": 1073,
+  "n_papers_fit_period": 283,
+  "representative_papers": [
+   {
+    "title": "Rethinking Ethical AI: A Dynamic Framework for Responsible Algorithmic Decision-Making",
+    "year": 2025,
+    "openalex_id": "W4414277820",
+    "similarity": 0.835
+   },
+   {
+    "title": "Human Values in the Age of Autonomous Technologies",
+    "year": 2021,
+    "openalex_id": "W7171081073",
+    "similarity": 0.806
+   },
+   {
+    "title": "The interrelation between data and AI ethics in the context of impact assessments",
+    "year": 2020,
+    "openalex_id": "W3092960325",
+    "similarity": 0.802
+   },
+   {
+    "title": "Ethics in Artificial Intelligence: A disjoint between knowing and acting",
+    "year": 2020,
+    "openalex_id": "W3048223527",
+    "similarity": 0.796
+   },
+   {
+    "title": "Ethical Challenges and Solutions of Generative AI: An Interdisciplinary Perspective",
+    "year": 2024,
+    "openalex_id": "W4401509761",
+    "similarity": 0.795
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Ethics and Social Impacts of AI",
+    0.83
+   ],
+   [
+    "Explainable Artificial Intelligence (XAI)",
+    0.056
+   ],
+   [
+    "Law, AI, and Intellectual Property",
+    0.041
+   ]
+  ],
+  "npmi": 0.4285,
+  "stability_jaccard": 0.495,
+  "neighbors": [
+   30,
+   44,
+   43,
+   56,
+   39
+  ],
+  "neighbor_similarity": [
+   0.738,
+   0.502,
+   0.471,
+   0.444,
+   0.42
+  ]
+ },
+ {
+  "topic": 23,
+  "label": "logics / modal logic / deontic",
+  "keywords": [
+   "logics",
+   "modal logic",
+   "deontic",
+   "epistemic logic",
+   "belief revision",
+   "conditionals",
+   "kripke",
+   "argumentation",
+   "paradox",
+   "calculi"
+  ],
+  "n_papers": 552,
+  "n_papers_fit_period": 350,
+  "representative_papers": [
+   {
+    "title": "LEGO-like Small-Model Constructions for \u00c5qvist's Logics",
+    "year": 2024,
+    "openalex_id": "W4396820098",
+    "similarity": 0.772
+   },
+   {
+    "title": "Bridging the Gap between Tableau and Consequence-Based Reasoning.",
+    "year": 2014,
+    "openalex_id": "W2403828064",
+    "similarity": 0.767
+   },
+   {
+    "title": "The Logic of Conditional Beliefs: Neighbourhood Semantics and Sequent Calculus",
+    "year": 2016,
+    "openalex_id": "W2605178286",
+    "similarity": 0.765
+   },
+   {
+    "title": "Inference of Abstraction for Grounded Predicate Logic",
+    "year": 2025,
+    "openalex_id": "W7114892478",
+    "similarity": 0.763
+   },
+   {
+    "title": "Epistemic Modals in Hypothetical Reasoning",
+    "year": 2022,
+    "openalex_id": "W4214907640",
+    "similarity": 0.756
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Logic, Reasoning, and Knowledge",
+    0.745
+   ],
+   [
+    "Multi-Agent Systems and Negotiation",
+    0.082
+   ],
+   [
+    "Bayesian Modeling and Causal Inference",
+    0.025
+   ]
+  ],
+  "npmi": -0.1415,
+  "stability_jaccard": 0.707,
+  "neighbors": [
+   46,
+   5,
+   50,
+   45,
+   43
+  ],
+  "neighbor_similarity": [
+   0.704,
+   0.558,
+   0.544,
+   0.535,
+   0.509
+  ]
+ },
+ {
+  "topic": 24,
+  "label": "kalman / unscented / cubature",
+  "keywords": [
+   "kalman",
+   "unscented",
+   "cubature",
+   "ekf",
+   "ukf",
+   "particle filter",
+   "error covariance",
+   "kf",
+   "noise covariance",
+   "nonlinear filtering"
+  ],
+  "n_papers": 442,
+  "n_papers_fit_period": 312,
+  "representative_papers": [
+   {
+    "title": "The Geometric Unscented Kalman Filter",
+    "year": 2020,
+    "openalex_id": "W3088576423",
+    "similarity": 0.835
+   },
+   {
+    "title": "Analysis on adaptive filtering for nonlinear dynamic estimation systems",
+    "year": 2014,
+    "openalex_id": "W2324603851",
+    "similarity": 0.83
+   },
+   {
+    "title": "Variants of extended Kalman filtering approaches for Bayesian tracking",
+    "year": 2016,
+    "openalex_id": "W2412392566",
+    "similarity": 0.806
+   },
+   {
+    "title": "Minimum Error Entropy Kalman Filter",
+    "year": 2019,
+    "openalex_id": "W2997297215",
+    "similarity": 0.8
+   },
+   {
+    "title": "Kalman Filter and Extended Kalman Filter: Theory, Numerical Applications and Performance Analysis",
+    "year": 2025,
+    "openalex_id": "W4412346208",
+    "similarity": 0.799
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Target Tracking and Data Fusion in Sensor Networks",
+    0.955
+   ],
+   [
+    "Metaheuristic Optimization Algorithms Research",
+    0.014
+   ],
+   [
+    "Gaussian Processes and Bayesian Inference",
+    0.011
+   ]
+  ],
+  "npmi": 0.3573,
+  "stability_jaccard": 0.96,
+  "neighbors": [
+   20,
+   55,
+   15,
+   10,
+   36
+  ],
+  "neighbor_similarity": [
+   0.772,
+   0.502,
+   0.372,
+   0.366,
+   0.347
+  ]
+ },
+ {
+  "topic": 25,
+  "label": "colony / ant / pheromone",
+  "keywords": [
+   "colony",
+   "ant",
+   "pheromone",
+   "bee",
+   "aco",
+   "abc",
+   "firefly",
+   "ants",
+   "wolf pack",
+   "bees"
+  ],
+  "n_papers": 687,
+  "n_papers_fit_period": 406,
+  "representative_papers": [
+   {
+    "title": "Hybrid Seeker Optimization Algorithm for Global Optimization",
+    "year": 2013,
+    "openalex_id": "W2314906888",
+    "similarity": 0.833
+   },
+   {
+    "title": "Balancing exploration and exploitation by using sequential execution cooperation between artificial bee colony and migrating birds optimization algorithms",
+    "year": 2016,
+    "openalex_id": "W2560629335",
+    "similarity": 0.83
+   },
+   {
+    "title": "Hybridisation of classical unidimensional search with ABC to improve exploitation capability",
+    "year": 2015,
+    "openalex_id": "W1819903358",
+    "similarity": 0.829
+   },
+   {
+    "title": "Experimental Comparison between Genetic Algorithm and Ant Colony Optimization on Traveling Salesman Problem",
+    "year": 2021,
+    "openalex_id": "W3129858189",
+    "similarity": 0.828
+   },
+   {
+    "title": "Butterfly optimizer",
+    "year": 2015,
+    "openalex_id": "W2423038840",
+    "similarity": 0.819
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Metaheuristic Optimization Algorithms Research",
+    0.956
+   ],
+   [
+    "Artificial Immune Systems Applications",
+    0.017
+   ],
+   [
+    "Advanced Clustering Algorithms Research",
+    0.009
+   ]
+  ],
+  "npmi": 0.1414,
+  "stability_jaccard": 0.592,
+  "neighbors": [
+   2,
+   32,
+   47,
+   36,
+   54
+  ],
+  "neighbor_similarity": [
+   0.858,
+   0.854,
+   0.79,
+   0.502,
+   0.493
+  ]
+ },
+ {
+  "topic": 26,
+  "label": "voice recognition / cepstral / speaker identification",
+  "keywords": [
+   "voice recognition",
+   "cepstral",
+   "speaker identification",
+   "mfcc",
+   "formant",
+   "speaker recognition",
+   "mel frequency",
+   "voice signal",
+   "speech recognition",
+   "speech signal"
+  ],
+  "n_papers": 729,
+  "n_papers_fit_period": 518,
+  "representative_papers": [
+   {
+    "title": "Speaker independent isolated words recognition system for Chhattisgarhi dialect",
+    "year": 2017,
+    "openalex_id": "W2787361071",
+    "similarity": 0.822
+   },
+   {
+    "title": "Development of Multilingual Speech Database for Speaker Recognition in Indian Languages",
+    "year": 2022,
+    "openalex_id": "W4229442002",
+    "similarity": 0.815
+   },
+   {
+    "title": "Using phone log-likelihood ratios as features for speaker recognition",
+    "year": 2013,
+    "openalex_id": "W176831429",
+    "similarity": 0.8
+   },
+   {
+    "title": "Speech Recognition System: A Review",
+    "year": 2015,
+    "openalex_id": "W1991792219",
+    "similarity": 0.795
+   },
+   {
+    "title": "An Approach to Extract Feature Using MFCC for Isolated Word in Speaker Identification System",
+    "year": 2018,
+    "openalex_id": "W3185351655",
+    "similarity": 0.791
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Speech Recognition and Synthesis",
+    0.914
+   ],
+   [
+    "Speech and dialogue systems",
+    0.048
+   ],
+   [
+    "Emotion and Mood Recognition",
+    0.012
+   ]
+  ],
+  "npmi": 0.3681,
+  "stability_jaccard": 0.946,
+  "neighbors": [
+   0,
+   34,
+   38,
+   4,
+   28
+  ],
+  "neighbor_similarity": [
+   0.833,
+   0.719,
+   0.558,
+   0.555,
+   0.55
+  ]
+ },
+ {
+  "topic": 27,
+  "label": "fl / federated / clients",
+  "keywords": [
+   "fl",
+   "federated",
+   "clients",
+   "non-iid",
+   "client",
+   "fedavg",
+   "central server",
+   "collaborative training",
+   "collaboratively train",
+   "local training"
+  ],
+  "n_papers": 1109,
+  "n_papers_fit_period": 161,
+  "representative_papers": [
+   {
+    "title": "Analysing Utility Loss in Federated Learning with Differential Privacy",
+    "year": 2023,
+    "openalex_id": "W4399147128",
+    "similarity": 0.892
+   },
+   {
+    "title": "Comparative assessment of federated and centralized machine learning",
+    "year": 2022,
+    "openalex_id": "W4225482289",
+    "similarity": 0.888
+   },
+   {
+    "title": "Concepts, Key Challenges and Open Problems of Federated Learning",
+    "year": 2021,
+    "openalex_id": "W3182280856",
+    "similarity": 0.882
+   },
+   {
+    "title": "Performance Optimization for Noise Interference Privacy Protection in Federated Learning",
+    "year": 2023,
+    "openalex_id": "W4379984795",
+    "similarity": 0.881
+   },
+   {
+    "title": "I. Federated Learning: Pushing Forward Machine Learning Without Scarifising Privacy",
+    "year": 2024,
+    "openalex_id": "W4407832018",
+    "similarity": 0.88
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Privacy-Preserving Technologies in Data",
+    0.948
+   ],
+   [
+    "Adversarial Robustness in Machine Learning",
+    0.014
+   ],
+   [
+    "Stochastic Gradient Optimization Techniques",
+    0.01
+   ]
+  ],
+  "npmi": 0.5328,
+  "stability_jaccard": 0.922,
+  "neighbors": [
+   44,
+   58,
+   33,
+   39,
+   7
+  ],
+  "neighbor_similarity": [
+   0.697,
+   0.639,
+   0.627,
+   0.61,
+   0.568
+  ]
+ },
+ {
+  "topic": 28,
+  "label": "dialogue / dialog / dialogues",
+  "keywords": [
+   "dialogue",
+   "dialog",
+   "dialogues",
+   "conversational",
+   "multi-turn",
+   "chatbots",
+   "chatbot",
+   "task-oriented",
+   "dialogs",
+   "conversation"
+  ],
+  "n_papers": 966,
+  "n_papers_fit_period": 335,
+  "representative_papers": [
+   {
+    "title": "CMCC: A Comprehensive and Large-Scale Human-Human Dataset for Dialogue Systems",
+    "year": 2022,
+    "openalex_id": "W4385573056",
+    "similarity": 0.811
+   },
+   {
+    "title": "The RLLChatbot: a solution to the ConvAI challenge",
+    "year": 2018,
+    "openalex_id": "W2899702143",
+    "similarity": 0.808
+   },
+   {
+    "title": "Prompting, Retrieval, Training: An exploration of different approaches for task-oriented dialogue generation",
+    "year": 2023,
+    "openalex_id": "W4389010546",
+    "similarity": 0.807
+   },
+   {
+    "title": "Evaluating Natural Language Understanding Services for Conversational Question Answering Systems",
+    "year": 2017,
+    "openalex_id": "W2786860129",
+    "similarity": 0.805
+   },
+   {
+    "title": "DIASER: A Unifying View On Task-oriented Dialogue Annotation",
+    "year": 2022,
+    "openalex_id": "W4285335910",
+    "similarity": 0.804
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Speech and dialogue systems",
+    0.578
+   ],
+   [
+    "Topic Modeling",
+    0.144
+   ],
+   [
+    "Natural Language Processing Techniques",
+    0.037
+   ]
+  ],
+  "npmi": 0.3746,
+  "stability_jaccard": 0.87,
+  "neighbors": [
+   19,
+   4,
+   0,
+   38,
+   11
+  ],
+  "neighbor_similarity": [
+   0.767,
+   0.638,
+   0.636,
+   0.622,
+   0.616
+  ]
+ },
+ {
+  "topic": 29,
+  "label": "k-means / c-means / fuzzy clustering",
+  "keywords": [
+   "k-means",
+   "c-means",
+   "fuzzy clustering",
+   "cluster validity",
+   "dbscan",
+   "k-medoids",
+   "cluster centers",
+   "initial cluster",
+   "centroids",
+   "number clusters"
+  ],
+  "n_papers": 619,
+  "n_papers_fit_period": 426,
+  "representative_papers": [
+   {
+    "title": "A Novel Approach to Clustering Algorithms and Their Comparative Performance Analysis on Different Data Set",
+    "year": 2017,
+    "openalex_id": "W2900012059",
+    "similarity": 0.863
+   },
+   {
+    "title": "An Efficient K-Means Algorithm and its Benchmarking against Other Algorithms",
+    "year": 2016,
+    "openalex_id": "W2977383210",
+    "similarity": 0.853
+   },
+   {
+    "title": "Survey of Different Partition Clustering Algorithms and their Comparative Studies",
+    "year": 2017,
+    "openalex_id": "W7219674311",
+    "similarity": 0.842
+   },
+   {
+    "title": "Validation of k-means and Threshold based Clustering Method",
+    "year": 2014,
+    "openalex_id": "W2189333799",
+    "similarity": 0.836
+   },
+   {
+    "title": "A comparative study of K-Means, K-Means++ and Fuzzy C-Means clustering algorithms",
+    "year": 2017,
+    "openalex_id": "W2735968258",
+    "similarity": 0.833
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Advanced Clustering Algorithms Research",
+    0.908
+   ],
+   [
+    "Metaheuristic Optimization Algorithms Research",
+    0.015
+   ],
+   [
+    "Bayesian Methods and Mixture Models",
+    0.013
+   ]
+  ],
+  "npmi": 0.138,
+  "stability_jaccard": 0.707,
+  "neighbors": [
+   12,
+   3,
+   54,
+   13,
+   40
+  ],
+  "neighbor_similarity": [
+   0.813,
+   0.612,
+   0.552,
+   0.53,
+   0.513
+  ]
+ },
+ {
+  "topic": 30,
+  "label": "humanity / ai technologies / inventions",
+  "keywords": [
+   "humanity",
+   "ai technologies",
+   "inventions",
+   "ai technology",
+   "ai governance",
+   "development ai",
+   "generative ai",
+   "generative artificial",
+   "intelligence ai",
+   "renewable energy"
+  ],
+  "n_papers": 1084,
+  "n_papers_fit_period": 286,
+  "representative_papers": [
+   {
+    "title": "Social Impact Of AI Technologies",
+    "year": 2023,
+    "openalex_id": "W7216246975",
+    "similarity": 0.804
+   },
+   {
+    "title": "Research, Challenges, and Triumphs in the Age of Artificial Intelligence",
+    "year": 2024,
+    "openalex_id": "W7217755022",
+    "similarity": 0.789
+   },
+   {
+    "title": "IMPACT OF ARTIFICIAL INTELLIGENCE CHANGING THE WORLD",
+    "year": 2020,
+    "openalex_id": "W4249586718",
+    "similarity": 0.789
+   },
+   {
+    "title": "QUO VADIS? GUIDELINES FOR THE ARTIFICIAL INTELLIGENCE ADVANCEMENT AND THE NECESSITY OF A NEW SOCIAL ANALYTICS",
+    "year": 2025,
+    "openalex_id": "W4416531195",
+    "similarity": 0.787
+   },
+   {
+    "title": "Applications of Artificial Intelligence",
+    "year": 2024,
+    "openalex_id": "W7215321797",
+    "similarity": 0.786
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Artificial Intelligence Applications",
+    0.389
+   ],
+   [
+    "Ethics and Social Impacts of AI",
+    0.312
+   ],
+   [
+    "Explainable Artificial Intelligence (XAI)",
+    0.088
+   ]
+  ],
+  "npmi": 0.0399,
+  "stability_jaccard": 0.54,
+  "neighbors": [
+   22,
+   43,
+   51,
+   53,
+   21
+  ],
+  "neighbor_similarity": [
+   0.738,
+   0.61,
+   0.564,
+   0.548,
+   0.512
+  ]
+ },
+ {
+  "topic": 31,
+  "label": "tor / traffic classification / encrypted traffic",
+  "keywords": [
+   "tor",
+   "traffic classification",
+   "encrypted traffic",
+   "network traffic",
+   "website fingerprinting",
+   "censorship",
+   "covert",
+   "packets",
+   "packet",
+   "dns"
+  ],
+  "n_papers": 350,
+  "n_papers_fit_period": 199,
+  "representative_papers": [
+   {
+    "title": "Traffic Classification of User Behaviors in Tor, I2P, ZeroNet, Freenet",
+    "year": 2020,
+    "openalex_id": "W3131230096",
+    "similarity": 0.827
+   },
+   {
+    "title": "Classifying Tor Traffic Encrypted Payload Using Machine Learning",
+    "year": 2024,
+    "openalex_id": "W4391019849",
+    "similarity": 0.803
+   },
+   {
+    "title": "Tor traffic analysis and detection via machine learning techniques",
+    "year": 2017,
+    "openalex_id": "W2782597251",
+    "similarity": 0.769
+   },
+   {
+    "title": "A statistical blind technique for recognition of internet traffic with dependence enforcement",
+    "year": 2014,
+    "openalex_id": "W2046817290",
+    "similarity": 0.759
+   },
+   {
+    "title": "Darknet Traffic Analysis Investigating the Impact of Modified Tor Traffic on Onion Service Traffic Classification",
+    "year": 2024,
+    "openalex_id": "W4396677936",
+    "similarity": 0.758
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Internet Traffic Analysis and Secure E-voting",
+    0.851
+   ],
+   [
+    "Adversarial Robustness in Machine Learning",
+    0.037
+   ],
+   [
+    "Artificial Immune Systems Applications",
+    0.02
+   ]
+  ],
+  "npmi": 0.1224,
+  "stability_jaccard": 0.789,
+  "neighbors": [
+   44,
+   27,
+   13,
+   39,
+   10
+  ],
+  "neighbor_similarity": [
+   0.607,
+   0.517,
+   0.512,
+   0.476,
+   0.453
+  ]
+ },
+ {
+  "topic": 32,
+  "label": "knapsack / qap / travelling",
+  "keywords": [
+   "knapsack",
+   "qap",
+   "travelling",
+   "combinatorial optimization",
+   "tabu search",
+   "salesman",
+   "quadratic assignment",
+   "harmony search",
+   "truss",
+   "hsa"
+  ],
+  "n_papers": 506,
+  "n_papers_fit_period": 345,
+  "representative_papers": [
+   {
+    "title": "New population-based simple algorithms for solving global optimisation problems",
+    "year": 2024,
+    "openalex_id": "W4392401382",
+    "similarity": 0.791
+   },
+   {
+    "title": "On Local vs. Population-Based Heuristics for Ground Station Scheduling",
+    "year": 2015,
+    "openalex_id": "W1495825715",
+    "similarity": 0.77
+   },
+   {
+    "title": "A parallel genetic algorithm to speed up the resolution of the algorithm selection problem",
+    "year": 2021,
+    "openalex_id": "W3182329341",
+    "similarity": 0.77
+   },
+   {
+    "title": "Evolution of Hybrid Genetic Algorithms and Optimization of Various Problems",
+    "year": 2018,
+    "openalex_id": "W7216082793",
+    "similarity": 0.74
+   },
+   {
+    "title": "A modified group search optimiser for constrained optimisation problems",
+    "year": 2013,
+    "openalex_id": "W1980587648",
+    "similarity": 0.739
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Metaheuristic Optimization Algorithms Research",
+    0.83
+   ],
+   [
+    "Constraint Satisfaction and Optimization",
+    0.047
+   ],
+   [
+    "AI-based Problem Solving and Planning",
+    0.034
+   ]
+  ],
+  "npmi": -0.0286,
+  "stability_jaccard": 0.222,
+  "neighbors": [
+   25,
+   47,
+   2,
+   46,
+   50
+  ],
+  "neighbor_similarity": [
+   0.854,
+   0.843,
+   0.731,
+   0.626,
+   0.546
+  ]
+ },
+ {
+  "topic": 33,
+  "label": "sgd / stochastic gradient / strongly convex",
+  "keywords": [
+   "sgd",
+   "stochastic gradient",
+   "strongly convex",
+   "descent",
+   "hessian",
+   "nonconvex",
+   "frac",
+   "nesterov",
+   "linear convergence",
+   "stochastic optimization"
+  ],
+  "n_papers": 806,
+  "n_papers_fit_period": 374,
+  "representative_papers": [
+   {
+    "title": "Learning Rates for Stochastic Gradient Descent With Nonconvex Objectives",
+    "year": 2021,
+    "openalex_id": "W3138434581",
+    "similarity": 0.834
+   },
+   {
+    "title": "Stochastic Polyak Step-size for SGD: An Adaptive Learning Rate for Fast Convergence",
+    "year": 2020,
+    "openalex_id": "W3007118755",
+    "similarity": 0.829
+   },
+   {
+    "title": "Uniform Convergence of Gradients for Non-Convex Learning and Optimization",
+    "year": 2018,
+    "openalex_id": "W2889830051",
+    "similarity": 0.811
+   },
+   {
+    "title": "A Hybrid Stochastic-Deterministic Minibatch Proximal Gradient Method for Efficient Optimization and Generalization",
+    "year": 2021,
+    "openalex_id": "W3166612201",
+    "similarity": 0.811
+   },
+   {
+    "title": "SGD: The Role of Implicit Regularization, Batch-size and Multiple-epochs",
+    "year": 2021,
+    "openalex_id": "W3178427280",
+    "similarity": 0.802
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Stochastic Gradient Optimization Techniques",
+    0.614
+   ],
+   [
+    "Neural Networks and Applications",
+    0.125
+   ],
+   [
+    "Privacy-Preserving Technologies in Data",
+    0.032
+   ]
+  ],
+  "npmi": 0.4048,
+  "stability_jaccard": 0.517,
+  "neighbors": [
+   58,
+   7,
+   6,
+   55,
+   39
+  ],
+  "neighbor_similarity": [
+   0.728,
+   0.705,
+   0.657,
+   0.642,
+   0.639
+  ]
+ },
+ {
+  "topic": 34,
+  "label": "speech emotion / ser / emotional speech",
+  "keywords": [
+   "speech emotion",
+   "ser",
+   "emotional speech",
+   "iemocap",
+   "cross-corpus",
+   "ravdess",
+   "erc",
+   "emotions speech",
+   "vocal",
+   "emotion recognition"
+  ],
+  "n_papers": 546,
+  "n_papers_fit_period": 222,
+  "representative_papers": [
+   {
+    "title": "SPEECH EMOTION RECOGNITION USING MACHINE LEARNING AND DEEP LEARNING",
+    "year": 2022,
+    "openalex_id": "W4286331400",
+    "similarity": 0.86
+   },
+   {
+    "title": "An enhanced speech emotion recognition using vision transformer",
+    "year": 2024,
+    "openalex_id": "W4399434529",
+    "similarity": 0.837
+   },
+   {
+    "title": "A Review on Emotion Recognition Algorithms using Speech Analysis",
+    "year": 2018,
+    "openalex_id": "W2791621930",
+    "similarity": 0.835
+   },
+   {
+    "title": "Speech Emotion Classification Analysis using Short-term Features",
+    "year": 2017,
+    "openalex_id": "W2809363594",
+    "similarity": 0.833
+   },
+   {
+    "title": "Enhancing Human-Computer Interaction through Emotion Recognition in Real-Life Speech",
+    "year": 2023,
+    "openalex_id": "W4379382689",
+    "similarity": 0.832
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Emotion and Mood Recognition",
+    0.863
+   ],
+   [
+    "Speech Recognition and Synthesis",
+    0.077
+   ],
+   [
+    "Sentiment Analysis and Opinion Mining",
+    0.051
+   ]
+  ],
+  "npmi": 0.198,
+  "stability_jaccard": 0.835,
+  "neighbors": [
+   59,
+   57,
+   26,
+   0,
+   14
+  ],
+  "neighbor_similarity": [
+   0.794,
+   0.792,
+   0.719,
+   0.716,
+   0.626
+  ]
+ },
+ {
+  "topic": 35,
+  "label": "lung cancer / histopathology / cancer detection",
+  "keywords": [
+   "lung cancer",
+   "histopathology",
+   "cancer detection",
+   "histopathological",
+   "wsis",
+   "thyroid",
+   "ct",
+   "cervical",
+   "nodules",
+   "u-net"
+  ],
+  "n_papers": 1057,
+  "n_papers_fit_period": 246,
+  "representative_papers": [
+   {
+    "title": "Machine Learning and Deep Learning Approaches for Cancer Histopathology Image Classification",
+    "year": 2025,
+    "openalex_id": "W4416075609",
+    "similarity": 0.887
+   },
+   {
+    "title": "Revolutionizing Breast Cancer Diagnosis: VGG16's Breakthrough in Histopathological Image Classification",
+    "year": 2024,
+    "openalex_id": "W4408565367",
+    "similarity": 0.886
+   },
+   {
+    "title": "Examine Breast Cancer images using convolutional networks models for analysis",
+    "year": 2025,
+    "openalex_id": "W4410938670",
+    "similarity": 0.879
+   },
+   {
+    "title": "Detection Of Breast Cancer Using Machine Learning On Histopathological Images",
+    "year": 2025,
+    "openalex_id": "W7216340420",
+    "similarity": 0.878
+   },
+   {
+    "title": "Leveraging an ensemble of EfficientNetV1 and EfficientNetV2 models for classification and interpretation of breast cancer histopathology images",
+    "year": 2025,
+    "openalex_id": "W4411866172",
+    "similarity": 0.873
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "AI in cancer detection",
+    0.917
+   ],
+   [
+    "Explainable Artificial Intelligence (XAI)",
+    0.036
+   ],
+   [
+    "Domain Adaptation and Few-Shot Learning",
+    0.014
+   ]
+  ],
+  "npmi": 0.1293,
+  "stability_jaccard": 0.941,
+  "neighbors": [
+   17,
+   7,
+   1,
+   58,
+   39
+  ],
+  "neighbor_similarity": [
+   0.787,
+   0.736,
+   0.649,
+   0.576,
+   0.554
+  ]
+ },
+ {
+  "topic": 36,
+  "label": "number hidden / hidden neurons / hidden nodes",
+  "keywords": [
+   "number hidden",
+   "hidden neurons",
+   "hidden nodes",
+   "neurons hidden",
+   "levenberg-marquardt",
+   "extreme machine",
+   "bp",
+   "hidden layer",
+   "elm",
+   "ann"
+  ],
+  "n_papers": 658,
+  "n_papers_fit_period": 418,
+  "representative_papers": [
+   {
+    "title": "An overview of Artificial neural network",
+    "year": 2019,
+    "openalex_id": "W2951645507",
+    "similarity": 0.784
+   },
+   {
+    "title": "An Novel Approach on the Number of Hidden Nodes Optimizing in Artificial Neural Network",
+    "year": 2022,
+    "openalex_id": "W4310877781",
+    "similarity": 0.779
+   },
+   {
+    "title": "Artificial Neural Networks and Its Application in Various Fields of Study",
+    "year": 2021,
+    "openalex_id": "W3154039705",
+    "similarity": 0.767
+   },
+   {
+    "title": "Analysis of Supervised Learning Methods on Artificial Neural Networks",
+    "year": 2020,
+    "openalex_id": "W3140273073",
+    "similarity": 0.765
+   },
+   {
+    "title": "Comprehensive Review of Backpropagation Neural Networks",
+    "year": 2024,
+    "openalex_id": "W4391964770",
+    "similarity": 0.765
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Neural Networks and Applications",
+    0.606
+   ],
+   [
+    "Machine Learning and ELM",
+    0.1
+   ],
+   [
+    "Metaheuristic Optimization Algorithms Research",
+    0.085
+   ]
+  ],
+  "npmi": 0.2735,
+  "stability_jaccard": 0.635,
+  "neighbors": [
+   6,
+   3,
+   54,
+   33,
+   10
+  ],
+  "neighbor_similarity": [
+   0.753,
+   0.627,
+   0.611,
+   0.59,
+   0.529
+  ]
+ },
+ {
+  "topic": 37,
+  "label": "tutoring / tutor / e-learning",
+  "keywords": [
+   "tutoring",
+   "tutor",
+   "e-learning",
+   "instructional",
+   "knowledge tracing",
+   "students",
+   "kt",
+   "itss",
+   "pedagogical",
+   "mastery"
+  ],
+  "n_papers": 626,
+  "n_papers_fit_period": 332,
+  "representative_papers": [
+   {
+    "title": "Intelligent and Adaptive Tutoring Systems: How to Integrate Learners",
+    "year": 2015,
+    "openalex_id": "W2081554714",
+    "similarity": 0.836
+   },
+   {
+    "title": "Analysis of Student Study Pattern for Personalized Learning using an Innovative Approach",
+    "year": 2024,
+    "openalex_id": "W4401768674",
+    "similarity": 0.812
+   },
+   {
+    "title": "COLLABORATIVE TUTORING: A MULTI-TUTOR APPROACH",
+    "year": 2020,
+    "openalex_id": "W3107538405",
+    "similarity": 0.801
+   },
+   {
+    "title": "An Adaptive and Interactive Agent Based ITS for Cognitive Skill Prediction and Improvement",
+    "year": 2018,
+    "openalex_id": "W1561733338",
+    "similarity": 0.798
+   },
+   {
+    "title": "AI ASSISTED STUDYING PARTNER FOR STUDENTS",
+    "year": 2024,
+    "openalex_id": "W4393986735",
+    "similarity": 0.793
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Intelligent Tutoring Systems and Adaptive Learning",
+    0.821
+   ],
+   [
+    "Edcuational Technology Systems",
+    0.075
+   ],
+   [
+    "Semantic Web and Ontologies",
+    0.029
+   ]
+  ],
+  "npmi": 0.253,
+  "stability_jaccard": 0.939,
+  "neighbors": [
+   51,
+   28,
+   53,
+   30,
+   43
+  ],
+  "neighbor_similarity": [
+   0.581,
+   0.521,
+   0.468,
+   0.463,
+   0.423
+  ]
+ },
+ {
+  "topic": 38,
+  "label": "treebank / parser / universal dependencies",
+  "keywords": [
+   "treebank",
+   "parser",
+   "universal dependencies",
+   "mwes",
+   "grammar",
+   "morphological",
+   "sindhi",
+   "treebanks",
+   "collocations",
+   "shakespeare"
+  ],
+  "n_papers": 941,
+  "n_papers_fit_period": 589,
+  "representative_papers": [
+   {
+    "title": "Categorization of Various Essential Datasets and Methods for Textual Spelling Detection and Normalization",
+    "year": 2017,
+    "openalex_id": "W2737164060",
+    "similarity": 0.783
+   },
+   {
+    "title": "Syntactic concordancing and multi-word expression detection",
+    "year": 2013,
+    "openalex_id": "W2017569274",
+    "similarity": 0.763
+   },
+   {
+    "title": "V\u00edceslovn\u00e9 lex\u00e9my v syntaktick\u00e9m kontextu",
+    "year": 2020,
+    "openalex_id": "W4399401822",
+    "similarity": 0.756
+   },
+   {
+    "title": "Automatic Language Identification for Romance Languages Using Stop Words and Diacritics",
+    "year": 2015,
+    "openalex_id": "W2294053401",
+    "similarity": 0.754
+   },
+   {
+    "title": "Annotated corpora and tools of the PARSEME Shared Task on Automatic Identification of Verbal Multiword Expressions (edition 1.0)",
+    "year": 2017,
+    "openalex_id": "W2917117793",
+    "similarity": 0.753
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Natural Language Processing Techniques",
+    0.768
+   ],
+   [
+    "Topic Modeling",
+    0.069
+   ],
+   [
+    "Authorship Attribution and Profiling",
+    0.056
+   ]
+  ],
+  "npmi": -0.2237,
+  "stability_jaccard": 0.494,
+  "neighbors": [
+   4,
+   41,
+   52,
+   40,
+   9
+  ],
+  "neighbor_similarity": [
+   0.833,
+   0.814,
+   0.751,
+   0.729,
+   0.686
+  ]
+ },
+ {
+  "topic": 39,
+  "label": "adversarial examples / adversarial attacks / adversarial attack",
+  "keywords": [
+   "adversarial examples",
+   "adversarial attacks",
+   "adversarial attack",
+   "adversarial robustness",
+   "backdoor",
+   "adversarial perturbations",
+   "vulnerable adversarial",
+   "attack success",
+   "white-box",
+   "adversarial training"
+  ],
+  "n_papers": 1151,
+  "n_papers_fit_period": 332,
+  "representative_papers": [
+   {
+    "title": "Adversarial Examples on Object Recognition: A Comprehensive Survey",
+    "year": 2020,
+    "openalex_id": "W3035584216",
+    "similarity": 0.885
+   },
+   {
+    "title": "Detecting Adversaries, yet Faltering to Noise? Leveraging Conditional Variational AutoEncoders for Adversary Detection in the Presence of Noisy Images",
+    "year": 2021,
+    "openalex_id": "W3214963113",
+    "similarity": 0.874
+   },
+   {
+    "title": "Transferable Adversarial Robustness using Adversarially Trained Autoencoders.",
+    "year": 2019,
+    "openalex_id": "W2972781078",
+    "similarity": 0.872
+   },
+   {
+    "title": "Distillation as a Defense to Adversarial Perturbations Against Deep Neural Networks",
+    "year": 2016,
+    "openalex_id": "W2174868984",
+    "similarity": 0.87
+   },
+   {
+    "title": "Unmasking the Vulnerabilities of Deep Learning Models: A Multi-Dimensional Analysis of Adversarial Attacks and Defenses",
+    "year": 2024,
+    "openalex_id": "W4401751761",
+    "similarity": 0.865
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Adversarial Robustness in Machine Learning",
+    0.849
+   ],
+   [
+    "Privacy-Preserving Technologies in Data",
+    0.045
+   ],
+   [
+    "Explainable Artificial Intelligence (XAI)",
+    0.026
+   ]
+  ],
+  "npmi": 0.4068,
+  "stability_jaccard": 0.917,
+  "neighbors": [
+   7,
+   58,
+   33,
+   27,
+   35
+  ],
+  "neighbor_similarity": [
+   0.766,
+   0.685,
+   0.639,
+   0.61,
+   0.554
+  ]
+ },
+ {
+  "topic": 40,
+  "label": "text categorization / rake / document classification",
+  "keywords": [
+   "text categorization",
+   "rake",
+   "document classification",
+   "afaan oromo",
+   "news texts",
+   "news text",
+   "classification text",
+   "keyword extraction",
+   "arabic text",
+   "text documents"
+  ],
+  "n_papers": 546,
+  "n_papers_fit_period": 365,
+  "representative_papers": [
+   {
+    "title": "Comparison analysis of Bangla news articles classification using support vector machine and logistic regression",
+    "year": 2023,
+    "openalex_id": "W4361291678",
+    "similarity": 0.816
+   },
+   {
+    "title": "Exploring Feature Selection and Support Vector Machine in Text Categorization",
+    "year": 2013,
+    "openalex_id": "W1972670082",
+    "similarity": 0.814
+   },
+   {
+    "title": "Afaan Oromo News Text Categorization using Decision Tree Classifier and Support Vector Machine: A Machine Learning Approach",
+    "year": 2017,
+    "openalex_id": "W4232209422",
+    "similarity": 0.812
+   },
+   {
+    "title": "Machine Learning approach to Document Classification using Concept based Features",
+    "year": 2015,
+    "openalex_id": "W2417354058",
+    "similarity": 0.805
+   },
+   {
+    "title": "TEXT CLASSIFICATION BASED ON SUPPORT VECTOR MACHINE",
+    "year": 2019,
+    "openalex_id": "W2984072578",
+    "similarity": 0.802
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Text and Document Classification Technologies",
+    0.52
+   ],
+   [
+    "Advanced Text Analysis Techniques",
+    0.13
+   ],
+   [
+    "Topic Modeling",
+    0.112
+   ]
+  ],
+  "npmi": -0.0901,
+  "stability_jaccard": 0.725,
+  "neighbors": [
+   9,
+   41,
+   48,
+   38,
+   4
+  ],
+  "neighbor_similarity": [
+   0.794,
+   0.764,
+   0.749,
+   0.729,
+   0.724
+  ]
+ },
+ {
+  "topic": 41,
+  "label": "word sense / wsd / sense disambiguation",
+  "keywords": [
+   "word sense",
+   "wsd",
+   "sense disambiguation",
+   "senses",
+   "semantic textual",
+   "textual similarity",
+   "relatedness",
+   "semantic similarity",
+   "wordnet",
+   "word similarity"
+  ],
+  "n_papers": 439,
+  "n_papers_fit_period": 295,
+  "representative_papers": [
+   {
+    "title": "GlossReader at SemEval-2021 Task 2: Reading Definitions Improves Contextualized Word Embeddings",
+    "year": 2021,
+    "openalex_id": "W3183332041",
+    "similarity": 0.798
+   },
+   {
+    "title": "What just happened? Evaluating retrofitted distributional word vectors",
+    "year": 2019,
+    "openalex_id": "W2945838657",
+    "similarity": 0.788
+   },
+   {
+    "title": "Paraphrase-Sense-Tagged Sentences",
+    "year": 2020,
+    "openalex_id": "W3163955464",
+    "similarity": 0.78
+   },
+   {
+    "title": "Improve Lexicon-based Word Embeddings By Word Sense Disambiguation",
+    "year": 2017,
+    "openalex_id": "W2737077772",
+    "similarity": 0.78
+   },
+   {
+    "title": "Developing Word Sense Disambiguation Corpuses Using Word2vec and Wu Palmer for Disambiguation",
+    "year": 2018,
+    "openalex_id": "W2902653764",
+    "similarity": 0.777
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Topic Modeling",
+    0.462
+   ],
+   [
+    "Natural Language Processing Techniques",
+    0.369
+   ],
+   [
+    "Advanced Text Analysis Techniques",
+    0.041
+   ]
+  ],
+  "npmi": 0.2704,
+  "stability_jaccard": 0.243,
+  "neighbors": [
+   11,
+   4,
+   38,
+   19,
+   9
+  ],
+  "neighbor_similarity": [
+   0.83,
+   0.824,
+   0.814,
+   0.774,
+   0.771
+  ]
+ },
+ {
+  "topic": 42,
+  "label": "rdf / sparql / lod",
+  "keywords": [
+   "rdf",
+   "sparql",
+   "lod",
+   "linked open",
+   "nosql",
+   "semantic web",
+   "endpoints",
+   "resource description",
+   "dbpedia",
+   "query processing"
+  ],
+  "n_papers": 464,
+  "n_papers_fit_period": 334,
+  "representative_papers": [
+   {
+    "title": "Semantic Data Integration for Knowledge Graph Construction at Query Time",
+    "year": 2017,
+    "openalex_id": "W2602816981",
+    "similarity": 0.847
+   },
+   {
+    "title": "The Vision of Semantic Web",
+    "year": 2019,
+    "openalex_id": "W2989882772",
+    "similarity": 0.834
+   },
+   {
+    "title": "Mediating Schema Ontology for Linked Open Data Cloud Integration Using Bottom-Up Schema Mapping",
+    "year": 2022,
+    "openalex_id": "W4320510362",
+    "similarity": 0.817
+   },
+   {
+    "title": "SimplePARQL: a new approach using keywords over SPARQL to query the web of data",
+    "year": 2015,
+    "openalex_id": "W1963918193",
+    "similarity": 0.812
+   },
+   {
+    "title": "An Efficient Query Solution for Large RDF Graphs",
+    "year": 2014,
+    "openalex_id": "W2315458034",
+    "similarity": 0.808
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Semantic Web and Ontologies",
+    0.864
+   ],
+   [
+    "Natural Language Processing Techniques",
+    0.047
+   ],
+   [
+    "Topic Modeling",
+    0.043
+   ]
+  ],
+  "npmi": 0.3251,
+  "stability_jaccard": 0.867,
+  "neighbors": [
+   45,
+   11,
+   41,
+   40,
+   9
+  ],
+  "neighbor_similarity": [
+   0.83,
+   0.758,
+   0.575,
+   0.499,
+   0.496
+  ]
+ },
+ {
+  "topic": 43,
+  "label": "agent-based / mas / negotiation",
+  "keywords": [
+   "agent-based",
+   "mas",
+   "negotiation",
+   "abm",
+   "jade",
+   "bdi",
+   "multi-agent",
+   "agentic",
+   "abms",
+   "multi agent"
+  ],
+  "n_papers": 442,
+  "n_papers_fit_period": 278,
+  "representative_papers": [
+   {
+    "title": "Towards an Adaptive and Normative Multi-Agent System Metamodel and Language: Existing Approaches and Research Opportunities",
+    "year": 2021,
+    "openalex_id": "W3216723754",
+    "similarity": 0.788
+   },
+   {
+    "title": "ARCHITECTURES OF INTELLIGENT AGENTS OF COHESIVE HYBRID INTELLIGENT MULTIAGENT SYSTEMS",
+    "year": 2022,
+    "openalex_id": "W4283031368",
+    "similarity": 0.772
+   },
+   {
+    "title": "SymAware: A Software Development Framework for Trustworthy Multi-Agent Systems with Situational Awareness",
+    "year": 2024,
+    "openalex_id": "W4403780398",
+    "similarity": 0.759
+   },
+   {
+    "title": "Agentifying Agentic AI",
+    "year": 2025,
+    "openalex_id": "W4416597110",
+    "similarity": 0.757
+   },
+   {
+    "title": "Agent-Based Models and Multi-Agent Systems: A Comprehensive Review of Distinctions, Synergies and Applications",
+    "year": 2025,
+    "openalex_id": "W4415378494",
+    "similarity": 0.754
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Multi-Agent Systems and Negotiation",
+    0.638
+   ],
+   [
+    "AI-based Problem Solving and Planning",
+    0.045
+   ],
+   [
+    "Psychiatry, Mental Health, Neuroscience",
+    0.043
+   ]
+  ],
+  "npmi": -0.1326,
+  "stability_jaccard": 0.822,
+  "neighbors": [
+   50,
+   53,
+   30,
+   23,
+   49
+  ],
+  "neighbor_similarity": [
+   0.634,
+   0.613,
+   0.61,
+   0.509,
+   0.501
+  ]
+ },
+ {
+  "topic": 44,
+  "label": "k-anonymity / anonymization / privacy preserving",
+  "keywords": [
+   "k-anonymity",
+   "anonymization",
+   "privacy preserving",
+   "differential privacy",
+   "location privacy",
+   "privacy protection",
+   "differentially private",
+   "local differential",
+   "lbs",
+   "location-based services"
+  ],
+  "n_papers": 904,
+  "n_papers_fit_period": 512,
+  "representative_papers": [
+   {
+    "title": "Differential Privacy and k-Anonymity-Based Privacy Preserving Data Publishing Scheme With Minimal Loss of Statistical Information",
+    "year": 2023,
+    "openalex_id": "W4387491801",
+    "similarity": 0.872
+   },
+   {
+    "title": "A Personalized Anonymization Technique Based On An Aggregate Formulation Implemented In Polynomial Time",
+    "year": 2015,
+    "openalex_id": "W1712271239",
+    "similarity": 0.83
+   },
+   {
+    "title": "A Unifying Privacy Analysis Framework for Unknown Domain Algorithms in Differential Privacy",
+    "year": 2023,
+    "openalex_id": "W4386875356",
+    "similarity": 0.822
+   },
+   {
+    "title": "Utility-Based Anonymization Using Generalization Boundaries to Protect Sensitive Attributes",
+    "year": 2015,
+    "openalex_id": "W1576305477",
+    "similarity": 0.82
+   },
+   {
+    "title": "Achieving k-anonymity using Minimum Spanning Tree based Partitioning",
+    "year": 2013,
+    "openalex_id": "W2170781460",
+    "similarity": 0.82
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Privacy-Preserving Technologies in Data",
+    0.95
+   ],
+   [
+    "Internet Traffic Analysis and Secure E-voting",
+    0.014
+   ],
+   [
+    "Ethics and Social Impacts of AI",
+    0.006
+   ]
+  ],
+  "npmi": 0.2574,
+  "stability_jaccard": 0.772,
+  "neighbors": [
+   27,
+   31,
+   22,
+   8,
+   39
+  ],
+  "neighbor_similarity": [
+   0.697,
+   0.607,
+   0.502,
+   0.474,
+   0.461
+  ]
+ },
+ {
+  "topic": 45,
+  "label": "ontology / ontologies / ontological",
+  "keywords": [
+   "ontology",
+   "ontologies",
+   "ontological",
+   "semantic interoperability",
+   "ontology-based",
+   "owl",
+   "knowledge management",
+   "competency questions",
+   "subject area",
+   "semantic retrieval"
+  ],
+  "n_papers": 685,
+  "n_papers_fit_period": 510,
+  "representative_papers": [
+   {
+    "title": "Ontology Learning Approaches to Provide Domain-Specific Knowledge Base",
+    "year": 2020,
+    "openalex_id": "W3089383423",
+    "similarity": 0.83
+   },
+   {
+    "title": "Comparative Study on Ontology Management Approaches in Semantic Web",
+    "year": 2018,
+    "openalex_id": "W2808061796",
+    "similarity": 0.825
+   },
+   {
+    "title": "Methodology for Automatic Ontology Generation Using Database Schema Information",
+    "year": 2018,
+    "openalex_id": "W2799420201",
+    "similarity": 0.818
+   },
+   {
+    "title": "Towards a Model Driven Semantics Web using the Ontology",
+    "year": 2013,
+    "openalex_id": "W4298256556",
+    "similarity": 0.816
+   },
+   {
+    "title": "Ontology engineering in the era of linked data",
+    "year": 2015,
+    "openalex_id": "W2136003188",
+    "similarity": 0.809
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Semantic Web and Ontologies",
+    0.947
+   ],
+   [
+    "Topic Modeling",
+    0.009
+   ],
+   [
+    "Advanced Computational Techniques and Applications",
+    0.007
+   ]
+  ],
+  "npmi": 0.1924,
+  "stability_jaccard": 0.951,
+  "neighbors": [
+   42,
+   11,
+   41,
+   51,
+   23
+  ],
+  "neighbor_similarity": [
+   0.83,
+   0.641,
+   0.547,
+   0.539,
+   0.535
+  ]
+ },
+ {
+  "topic": 46,
+  "label": "sat / asp / set programming",
+  "keywords": [
+   "sat",
+   "asp",
+   "set programming",
+   "constraint programming",
+   "satisfiability",
+   "maxsat",
+   "answer set",
+   "solvers",
+   "clauses",
+   "ilp"
+  ],
+  "n_papers": 303,
+  "n_papers_fit_period": 173,
+  "representative_papers": [
+   {
+    "title": "Disjunctive answer set solvers via templates",
+    "year": 2015,
+    "openalex_id": "W2265416015",
+    "similarity": 0.805
+   },
+   {
+    "title": "Exploiting Symmetries in MUS Computation",
+    "year": 2025,
+    "openalex_id": "W4409365098",
+    "similarity": 0.781
+   },
+   {
+    "title": "A Formal Approach for Cautious Reasoning in Answer Set Programming (Extended Abstract)",
+    "year": 2020,
+    "openalex_id": "W3041629971",
+    "similarity": 0.765
+   },
+   {
+    "title": "SAT and SMT: Their Algorithm Designs and Applications",
+    "year": 2013,
+    "openalex_id": "W2081058391",
+    "similarity": 0.761
+   },
+   {
+    "title": "Satisfiability modulo constraint handling rules (extended abstract)",
+    "year": 2013,
+    "openalex_id": "W2401079607",
+    "similarity": 0.737
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Constraint Satisfaction and Optimization",
+    0.413
+   ],
+   [
+    "Logic, Reasoning, and Knowledge",
+    0.218
+   ],
+   [
+    "Topic Modeling",
+    0.119
+   ]
+  ],
+  "npmi": 0.2557,
+  "stability_jaccard": 0.242,
+  "neighbors": [
+   23,
+   50,
+   32,
+   5,
+   42
+  ],
+  "neighbor_similarity": [
+   0.704,
+   0.681,
+   0.626,
+   0.558,
+   0.489
+  ]
+ },
+ {
+  "topic": 47,
+  "label": "differential evolution / crossover / genetic programming",
+  "keywords": [
+   "differential evolution",
+   "crossover",
+   "genetic programming",
+   "bloat",
+   "offspring",
+   "recombination",
+   "evolutionary computation",
+   "mutation",
+   "eas",
+   "cma-es"
+  ],
+  "n_papers": 568,
+  "n_papers_fit_period": 398,
+  "representative_papers": [
+   {
+    "title": "Balancing the Influence of Evolutionary Operators for Global optimization",
+    "year": 2020,
+    "openalex_id": "W3083233819",
+    "similarity": 0.817
+   },
+   {
+    "title": "HARD-DE: Hierarchical ARchive Based Mutation Strategy With Depth Information of Evolution for the Enhancement of Differential Evolution on Numerical Optimization",
+    "year": 2019,
+    "openalex_id": "W2908549093",
+    "similarity": 0.814
+   },
+   {
+    "title": "Solving large-scale global optimization problems using enhanced adaptive differential evolution algorithm",
+    "year": 2017,
+    "openalex_id": "W2604750196",
+    "similarity": 0.813
+   },
+   {
+    "title": "Design Optimization Techniques Using Evolutionary Algorithms: A Computational Intelligence Perspective",
+    "year": 2021,
+    "openalex_id": "W7143329337",
+    "similarity": 0.81
+   },
+   {
+    "title": "Introduction to evolution strategies",
+    "year": 2014,
+    "openalex_id": "W2069016329",
+    "similarity": 0.809
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Metaheuristic Optimization Algorithms Research",
+    0.699
+   ],
+   [
+    "Evolutionary Algorithms and Applications",
+    0.246
+   ],
+   [
+    "Artificial Immune Systems Applications",
+    0.023
+   ]
+  ],
+  "npmi": 0.144,
+  "stability_jaccard": 0.509,
+  "neighbors": [
+   32,
+   25,
+   2,
+   36,
+   46
+  ],
+  "neighbor_similarity": [
+   0.843,
+   0.79,
+   0.721,
+   0.498,
+   0.462
+  ]
+ },
+ {
+  "topic": 48,
+  "label": "reviews / google play / play store",
+  "keywords": [
+   "reviews",
+   "google play",
+   "play store",
+   "product features",
+   "opinion mining",
+   "hotel",
+   "product review",
+   "customer satisfaction",
+   "online review",
+   "tripadvisor"
+  ],
+  "n_papers": 491,
+  "n_papers_fit_period": 233,
+  "representative_papers": [
+   {
+    "title": "Machine Learning Based Sentiment Analysis and Swarm Intelligence",
+    "year": 2023,
+    "openalex_id": "W4366376576",
+    "similarity": 0.87
+   },
+   {
+    "title": "Sentiment Classification by Semantic Orientation Using SentiWordNet Lexicon from Onli ne Customer Reviews",
+    "year": 2015,
+    "openalex_id": "W2186716411",
+    "similarity": 0.864
+   },
+   {
+    "title": "Semisupervised Learning Based Opinion Summarization and Classification for Online Product Reviews",
+    "year": 2013,
+    "openalex_id": "W1972297451",
+    "similarity": 0.863
+   },
+   {
+    "title": "Opinion Mining for restaurant reviews using Naive Bayes Algorithm",
+    "year": 2021,
+    "openalex_id": "W3176488162",
+    "similarity": 0.859
+   },
+   {
+    "title": "Machine learning-based Sentiment Analysis: A Comprehensive Review",
+    "year": 2024,
+    "openalex_id": "W4398186240",
+    "similarity": 0.858
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Sentiment Analysis and Opinion Mining",
+    0.941
+   ],
+   [
+    "Topic Modeling",
+    0.016
+   ],
+   [
+    "Text and Document Classification Technologies",
+    0.012
+   ]
+  ],
+  "npmi": -0.1148,
+  "stability_jaccard": 0.417,
+  "neighbors": [
+   18,
+   14,
+   40,
+   9,
+   56
+  ],
+  "neighbor_similarity": [
+   0.874,
+   0.791,
+   0.749,
+   0.69,
+   0.676
+  ]
+ },
+ {
+  "topic": 49,
+  "label": "marl / multi-agent reinforcement / rl",
+  "keywords": [
+   "marl",
+   "multi-agent reinforcement",
+   "rl",
+   "off-policy",
+   "offline reinforcement",
+   "actor-critic",
+   "reward",
+   "sample efficiency",
+   "rewards",
+   "policy gradient"
+  ],
+  "n_papers": 1256,
+  "n_papers_fit_period": 494,
+  "representative_papers": [
+   {
+    "title": "Computationally Efficient Reinforcement Learning: Targeted Exploration leveraging Simple Rules",
+    "year": 2023,
+    "openalex_id": "W4391020496",
+    "similarity": 0.848
+   },
+   {
+    "title": "Constrained Policy Improvement for Safe and Efficient Reinforcement Learning",
+    "year": 2018,
+    "openalex_id": "W2958919132",
+    "similarity": 0.822
+   },
+   {
+    "title": "Stochastic Curiosity Maximizing Exploration",
+    "year": 2020,
+    "openalex_id": "W3090196474",
+    "similarity": 0.814
+   },
+   {
+    "title": "Applications of Reinforcement Learning in Next-Gen AI",
+    "year": 2019,
+    "openalex_id": "W4408340138",
+    "similarity": 0.811
+   },
+   {
+    "title": "The Actor-Advisor: Policy Gradient With Off-Policy Advice",
+    "year": 2019,
+    "openalex_id": "W2911305319",
+    "similarity": 0.811
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Reinforcement Learning in Robotics",
+    0.825
+   ],
+   [
+    "Domain Adaptation and Few-Shot Learning",
+    0.022
+   ],
+   [
+    "Artificial Intelligence in Games",
+    0.021
+   ]
+  ],
+  "npmi": 0.2986,
+  "stability_jaccard": 0.893,
+  "neighbors": [
+   21,
+   50,
+   33,
+   53,
+   6
+  ],
+  "neighbor_similarity": [
+   0.864,
+   0.738,
+   0.632,
+   0.628,
+   0.581
+  ]
+ },
+ {
+  "topic": 50,
+  "label": "pomdp / htn / classical planning",
+  "keywords": [
+   "pomdp",
+   "htn",
+   "classical planning",
+   "pomdps",
+   "automated planning",
+   "observable markov",
+   "mdps",
+   "planners",
+   "pddl",
+   "plans"
+  ],
+  "n_papers": 305,
+  "n_papers_fit_period": 166,
+  "representative_papers": [
+   {
+    "title": "Online Partial Conditional Plan Synthesis for POMDPs With Safe-Reachability Objectives: Methods and Experiments",
+    "year": 2021,
+    "openalex_id": "W3131686484",
+    "similarity": 0.837
+   },
+   {
+    "title": "Practical Resolution Methods for MDPs in Robotics Exemplified With Disassembly Planning",
+    "year": 2019,
+    "openalex_id": "W2919089852",
+    "similarity": 0.806
+   },
+   {
+    "title": "When Quality Matters: Constraint Programming for Automated Temporal and Numeric Planning",
+    "year": 2025,
+    "openalex_id": "W4417339230",
+    "similarity": 0.792
+   },
+   {
+    "title": "Satisficing and Optimal Generalised Planning via Goal Regression (Extended Version)",
+    "year": 2025,
+    "openalex_id": "W4416343282",
+    "similarity": 0.786
+   },
+   {
+    "title": "Fault Tolerant Planning: Complexity and Compilation",
+    "year": 2013,
+    "openalex_id": "W426974520",
+    "similarity": 0.784
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "AI-based Problem Solving and Planning",
+    0.534
+   ],
+   [
+    "Reinforcement Learning in Robotics",
+    0.223
+   ],
+   [
+    "Constraint Satisfaction and Optimization",
+    0.039
+   ]
+  ],
+  "npmi": -0.223,
+  "stability_jaccard": 0.11,
+  "neighbors": [
+   49,
+   21,
+   46,
+   43,
+   53
+  ],
+  "neighbor_similarity": [
+   0.738,
+   0.728,
+   0.681,
+   0.634,
+   0.604
+  ]
+ },
+ {
+  "topic": 51,
+  "label": "forward chaining / pakar / penyakit",
+  "keywords": [
+   "forward chaining",
+   "pakar",
+   "penyakit",
+   "sistem",
+   "certainty factor",
+   "yang",
+   "dengan",
+   "pests",
+   "ini",
+   "metode"
+  ],
+  "n_papers": 409,
+  "n_papers_fit_period": 229,
+  "representative_papers": [
+   {
+    "title": "Implementasi Metode Dempster Shafer Pada Sistem Pakar Diagnosis Penyakit Ginjal Berbasis Web Dengan Menggunakan Php Dan Mysql",
+    "year": 2018,
+    "openalex_id": "W2901783000",
+    "similarity": 0.783
+   },
+   {
+    "title": "SISTEM PAKAR DIAGNOSA PENYAKIT TANAMAN PADI BERBASIS WEB",
+    "year": 2019,
+    "openalex_id": "W4411111012",
+    "similarity": 0.771
+   },
+   {
+    "title": "PENERAPAN CERTAINTY FACTOR DALAM MELAKUKAN ANAMNESIS PADA WEBSITE DIAGNOSIS PENYAKIT AKIBAT KERJA FAKTOR BAHAYA LARUTAN ASAM",
+    "year": 2025,
+    "openalex_id": "W7220507093",
+    "similarity": 0.758
+   },
+   {
+    "title": "Analisis Penyakit Pada Tanaman Cabai Dengan Metode Case Based Reasoning Berbasis Web",
+    "year": 2021,
+    "openalex_id": "W3152518146",
+    "similarity": 0.744
+   },
+   {
+    "title": "Penerapan Metode Cased Based Reasoning dalam Mendiagnosa Penyakit TB Paru Berbasis Web: Studi Kasus: PKM Kabukarudi",
+    "year": 2024,
+    "openalex_id": "W4404337529",
+    "similarity": 0.741
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Edcuational Technology Systems",
+    0.381
+   ],
+   [
+    "Advanced Computational Techniques and Applications",
+    0.09
+   ],
+   [
+    "AI-based Problem Solving and Planning",
+    0.061
+   ]
+  ],
+  "npmi": 0.6019,
+  "stability_jaccard": 0.536,
+  "neighbors": [
+   54,
+   37,
+   30,
+   45,
+   40
+  ],
+  "neighbor_similarity": [
+   0.661,
+   0.581,
+   0.564,
+   0.539,
+   0.49
+  ]
+ },
+ {
+  "topic": 52,
+  "label": "neural machine / nmt / machine translation",
+  "keywords": [
+   "neural machine",
+   "nmt",
+   "machine translation",
+   "translation quality",
+   "mt",
+   "bleu",
+   "wmt",
+   "translations",
+   "language pairs",
+   "post-editing"
+  ],
+  "n_papers": 690,
+  "n_papers_fit_period": 342,
+  "representative_papers": [
+   {
+    "title": "NRC Machine Translation System for WMT 2017",
+    "year": 2017,
+    "openalex_id": "W2756726036",
+    "similarity": 0.851
+   },
+   {
+    "title": "Neural Machine Translation: A Review of the Approaches",
+    "year": 2019,
+    "openalex_id": "W2979839259",
+    "similarity": 0.848
+   },
+   {
+    "title": "A Paradigm Shift in Machine Translation: Boosting Translation Performance of Large Language Models",
+    "year": 2024,
+    "openalex_id": "W4386977391",
+    "similarity": 0.838
+   },
+   {
+    "title": "Unsupervised Learning vs. Round-Tripping in SpanishTurkish Machine Translation",
+    "year": 2023,
+    "openalex_id": "W4362014610",
+    "similarity": 0.827
+   },
+   {
+    "title": "Guiding Neural Machine Translation with Bilingual Phrase Knowledge",
+    "year": 2025,
+    "openalex_id": "W4408097708",
+    "similarity": 0.826
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Natural Language Processing Techniques",
+    0.826
+   ],
+   [
+    "Topic Modeling",
+    0.096
+   ],
+   [
+    "Speech Recognition and Synthesis",
+    0.046
+   ]
+  ],
+  "npmi": 0.5417,
+  "stability_jaccard": 0.847,
+  "neighbors": [
+   4,
+   19,
+   38,
+   41,
+   0
+  ],
+  "neighbor_similarity": [
+   0.83,
+   0.786,
+   0.751,
+   0.672,
+   0.632
+  ]
+ },
+ {
+  "topic": 53,
+  "label": "chess / player / players",
+  "keywords": [
+   "chess",
+   "player",
+   "players",
+   "game",
+   "games",
+   "gameplay",
+   "procedural content",
+   "pcg",
+   "npc",
+   "rts"
+  ],
+  "n_papers": 435,
+  "n_papers_fit_period": 240,
+  "representative_papers": [
+   {
+    "title": "Hierarchical Portfolio Search: Prismata's Robust AI Architecture for Games with Large Search Spaces",
+    "year": 2015,
+    "openalex_id": "W2727436414",
+    "similarity": 0.783
+   },
+   {
+    "title": "A GP-based Video Game Player",
+    "year": 2015,
+    "openalex_id": "W2037790718",
+    "similarity": 0.781
+   },
+   {
+    "title": "Computational Intelligence-based Entertaining Level Generation for Platform Games",
+    "year": 2015,
+    "openalex_id": "W2407254941",
+    "similarity": 0.776
+   },
+   {
+    "title": "Portfolio Online Evolution in StarCraft",
+    "year": 2016,
+    "openalex_id": "W2726569368",
+    "similarity": 0.769
+   },
+   {
+    "title": "Applying supervised and reinforcement learning methods to create neural-network-based agents for playing StarCraft II",
+    "year": 2021,
+    "openalex_id": "W3202901224",
+    "similarity": 0.768
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Artificial Intelligence in Games",
+    0.791
+   ],
+   [
+    "Reinforcement Learning in Robotics",
+    0.03
+   ],
+   [
+    "Evolutionary Algorithms and Applications",
+    0.028
+   ]
+  ],
+  "npmi": 0.272,
+  "stability_jaccard": 0.905,
+  "neighbors": [
+   49,
+   43,
+   50,
+   21,
+   30
+  ],
+  "neighbor_similarity": [
+   0.628,
+   0.613,
+   0.604,
+   0.59,
+   0.548
+  ]
+ },
+ {
+  "topic": 54,
+  "label": "fuzzy cognitive / fuzzy sets / cognitive maps",
+  "keywords": [
+   "fuzzy cognitive",
+   "fuzzy sets",
+   "cognitive maps",
+   "fuzzy inference",
+   "tsk",
+   "non-singleton",
+   "fuzzy set",
+   "type- fuzzy",
+   "fuzzy rules",
+   "interval type-"
+  ],
+  "n_papers": 385,
+  "n_papers_fit_period": 291,
+  "representative_papers": [
+   {
+    "title": "Fuzzy sets for data mining and recommendation algorithms",
+    "year": 2020,
+    "openalex_id": "W3000615738",
+    "similarity": 0.798
+   },
+   {
+    "title": "FUZZY SYSTEMS BASED ON FUZZY LOGIC AND THEIR APPLICATION TO OPTIMIZATION PROBLEMS",
+    "year": 2021,
+    "openalex_id": "W3168856749",
+    "similarity": 0.781
+   },
+   {
+    "title": "Generating interpretable Mamdani-type fuzzy rules using a neuro-fuzzy system based on radial basis functions",
+    "year": 2014,
+    "openalex_id": "W1979129872",
+    "similarity": 0.766
+   },
+   {
+    "title": "Fuzzy, neural network and expert systems methodologies and applications-a review",
+    "year": 2015,
+    "openalex_id": "W2399178286",
+    "similarity": 0.753
+   },
+   {
+    "title": "Applying a Revised Approach of Fuzzy Cognitive Maps on a Hybrid Electrical Energy System",
+    "year": 2017,
+    "openalex_id": "W4231113418",
+    "similarity": 0.751
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Fuzzy Logic and Control Systems",
+    0.647
+   ],
+   [
+    "Cognitive Science and Mapping",
+    0.143
+   ],
+   [
+    "Advanced Clustering Algorithms Research",
+    0.055
+   ]
+  ],
+  "npmi": -0.1444,
+  "stability_jaccard": 0.573,
+  "neighbors": [
+   15,
+   51,
+   36,
+   29,
+   3
+  ],
+  "neighbor_similarity": [
+   0.724,
+   0.661,
+   0.611,
+   0.552,
+   0.546
+  ]
+ },
+ {
+  "topic": 55,
+  "label": "gaussian process / mixtures / gaussian processes",
+  "keywords": [
+   "gaussian process",
+   "mixtures",
+   "gaussian processes",
+   "dirichlet process",
+   "nonparametric",
+   "finite mixture",
+   "process regression",
+   "gpr",
+   "process gp",
+   "mixture components"
+  ],
+  "n_papers": 549,
+  "n_papers_fit_period": 349,
+  "representative_papers": [
+   {
+    "title": "Mixtures of Gaussian Processes for regression under multiple prior distributions",
+    "year": 2021,
+    "openalex_id": "W3154615872",
+    "similarity": 0.759
+   },
+   {
+    "title": "Variational Inference for Watson Mixture Model",
+    "year": 2015,
+    "openalex_id": "W322150642",
+    "similarity": 0.759
+   },
+   {
+    "title": "Adaptive Low-Complexity Sequential Inference for Dirichlet Process Mixture Models",
+    "year": 2015,
+    "openalex_id": "W1640890334",
+    "similarity": 0.755
+   },
+   {
+    "title": "Accurate and Scalable Stochastic Gaussian Process Regression via Learnable Coreset-based Variational Inference",
+    "year": 2025,
+    "openalex_id": "W4388327625",
+    "similarity": 0.754
+   },
+   {
+    "title": "Variational Inference for Latent Variables and Uncertain Inputs in Gaussian Processes",
+    "year": 2016,
+    "openalex_id": "W2278171434",
+    "similarity": 0.754
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Bayesian Methods and Mixture Models",
+    0.383
+   ],
+   [
+    "Gaussian Processes and Bayesian Inference",
+    0.337
+   ],
+   [
+    "Bayesian Modeling and Causal Inference",
+    0.06
+   ]
+  ],
+  "npmi": 0.0261,
+  "stability_jaccard": 0.703,
+  "neighbors": [
+   5,
+   33,
+   12,
+   58,
+   7
+  ],
+  "neighbor_similarity": [
+   0.683,
+   0.642,
+   0.617,
+   0.605,
+   0.513
+  ]
+ },
+ {
+  "topic": 56,
+  "label": "hate / cyberbullying / speech detection",
+  "keywords": [
+   "hate",
+   "cyberbullying",
+   "speech detection",
+   "harassment",
+   "hateful",
+   "abusive",
+   "offensive",
+   "bullying",
+   "moderation",
+   "toxic"
+  ],
+  "n_papers": 769,
+  "n_papers_fit_period": 326,
+  "representative_papers": [
+   {
+    "title": "Automatic offensive language detection from Twitter data using machine learning and feature selection of metadata",
+    "year": 2020,
+    "openalex_id": "W3014309243",
+    "similarity": 0.838
+   },
+   {
+    "title": "An Identification of Fake Contents Using Text-mining Techniques",
+    "year": 2024,
+    "openalex_id": "W7203547783",
+    "similarity": 0.834
+   },
+   {
+    "title": "SocialHaterBERT: A dichotomous approach for automatically detecting hate speech on Twitter through textual analysis and user profiles",
+    "year": 2022,
+    "openalex_id": "W4311922112",
+    "similarity": 0.828
+   },
+   {
+    "title": "Detecting Offensive Content on Twitter During Proud Boys Riots",
+    "year": 2021,
+    "openalex_id": "W4210747227",
+    "similarity": 0.82
+   },
+   {
+    "title": "Decoding Digital Discourse: Artificial Intelligence \u2013 powered Cyberbullying Detection",
+    "year": 2024,
+    "openalex_id": "W4393264289",
+    "similarity": 0.819
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Hate Speech and Cyberbullying Detection",
+    0.549
+   ],
+   [
+    "Sentiment Analysis and Opinion Mining",
+    0.146
+   ],
+   [
+    "Authorship Attribution and Profiling",
+    0.09
+   ]
+  ],
+  "npmi": 0.4643,
+  "stability_jaccard": 0.642,
+  "neighbors": [
+   18,
+   14,
+   40,
+   48,
+   9
+  ],
+  "neighbor_similarity": [
+   0.845,
+   0.747,
+   0.689,
+   0.676,
+   0.664
+  ]
+ },
+ {
+  "topic": 57,
+  "label": "eeg / physiological / ecg",
+  "keywords": [
+   "eeg",
+   "physiological",
+   "ecg",
+   "stress",
+   "electroencephalogram",
+   "wearable",
+   "eeg-based",
+   "gsr",
+   "electroencephalography",
+   "electrodermal"
+  ],
+  "n_papers": 591,
+  "n_papers_fit_period": 293,
+  "representative_papers": [
+   {
+    "title": "Emotion Classification using Physiological Signals: A Recent Survey",
+    "year": 2022,
+    "openalex_id": "W4280564661",
+    "similarity": 0.841
+   },
+   {
+    "title": "Multi-modal Approach for Affective Computing",
+    "year": 2018,
+    "openalex_id": "W2963927969",
+    "similarity": 0.82
+   },
+   {
+    "title": "Emotion assessing using valence-arousal evaluation based on peripheral physiological signals and support vector machine",
+    "year": 2016,
+    "openalex_id": "W2614850700",
+    "similarity": 0.818
+   },
+   {
+    "title": "Analysis of Multiple Emotions from Electroencephalogram Signals Using Machine Learning Models",
+    "year": 2024,
+    "openalex_id": "W4405962714",
+    "similarity": 0.816
+   },
+   {
+    "title": "Review on Various Emotional Disorders by Analyzing Human Brain Signal Patterns (EEG Signals)",
+    "year": 2019,
+    "openalex_id": "W2980451705",
+    "similarity": 0.816
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Emotion and Mood Recognition",
+    0.942
+   ],
+   [
+    "Psychiatry, Mental Health, Neuroscience",
+    0.02
+   ],
+   [
+    "Sentiment Analysis and Opinion Mining",
+    0.015
+   ]
+  ],
+  "npmi": 0.3709,
+  "stability_jaccard": 0.809,
+  "neighbors": [
+   34,
+   59,
+   18,
+   1,
+   26
+  ],
+  "neighbor_similarity": [
+   0.792,
+   0.774,
+   0.491,
+   0.46,
+   0.441
+  ]
+ },
+ {
+  "topic": 58,
+  "label": "multi-label / partial label / unlabeled samples",
+  "keywords": [
+   "multi-label",
+   "partial label",
+   "unlabeled samples",
+   "automl",
+   "pml",
+   "label distribution",
+   "multilabel",
+   "label noise",
+   "label correlations",
+   "hpo"
+  ],
+  "n_papers": 1071,
+  "n_papers_fit_period": 495,
+  "representative_papers": [
+   {
+    "title": "Teaching-to-Learn and Learning-to-Teach for Few Labeled Classification",
+    "year": 2016,
+    "openalex_id": "W2577157942",
+    "similarity": 0.757
+   },
+   {
+    "title": "LiBRe: Label-Wise Selection of Base Learners in Binary Relevance for Multi-label Classification",
+    "year": 2020,
+    "openalex_id": "W3015414360",
+    "similarity": 0.755
+   },
+   {
+    "title": "Determined Multi-Label Learning via Similarity-Based Prompt",
+    "year": 2025,
+    "openalex_id": "W4415708066",
+    "similarity": 0.754
+   },
+   {
+    "title": "Lower Bounds on Cross-Entropy Loss in the Presence of Test-time Adversaries",
+    "year": 2021,
+    "openalex_id": "W3154218688",
+    "similarity": 0.744
+   },
+   {
+    "title": "From Theory to Practice: Efficient Active Cost-sensitive Classification with Expected Error Reduction",
+    "year": 2017,
+    "openalex_id": "W2624504986",
+    "similarity": 0.744
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Machine Learning and Data Classification",
+    0.187
+   ],
+   [
+    "Machine Learning and Algorithms",
+    0.161
+   ],
+   [
+    "Domain Adaptation and Few-Shot Learning",
+    0.125
+   ]
+  ],
+  "npmi": -0.5326,
+  "stability_jaccard": 0.684,
+  "neighbors": [
+   7,
+   3,
+   33,
+   1,
+   39
+  ],
+  "neighbor_similarity": [
+   0.819,
+   0.816,
+   0.728,
+   0.693,
+   0.685
+  ]
+ },
+ {
+  "topic": 59,
+  "label": "expression recognition / facial expression / micro-expression",
+  "keywords": [
+   "expression recognition",
+   "facial expression",
+   "micro-expression",
+   "fer",
+   "facial emotion",
+   "facial expressions",
+   "recognition facial",
+   "ck",
+   "micro-expressions",
+   "facial action"
+  ],
+  "n_papers": 551,
+  "n_papers_fit_period": 242,
+  "representative_papers": [
+   {
+    "title": "Real-Time Facial Emotion Recognition",
+    "year": 2021,
+    "openalex_id": "W3214419959",
+    "similarity": 0.869
+   },
+   {
+    "title": "A Hybrid Approach for Facial Expression Recognition",
+    "year": 2018,
+    "openalex_id": "W2803752747",
+    "similarity": 0.859
+   },
+   {
+    "title": "A Survey on Factors Affecting Facial Expression Recognition based on Convolutional Neural Networks",
+    "year": 2020,
+    "openalex_id": "W3089923070",
+    "similarity": 0.849
+   },
+   {
+    "title": "Real-Time Emotion Classification and Prediction Using a Hybrid Facial Expression Recognition Model Emotion Recognition in Human Resources\u2019 Future",
+    "year": 2025,
+    "openalex_id": "W4413115069",
+    "similarity": 0.847
+   },
+   {
+    "title": "Facial Emotion Recognition Analysis using Deep Convolution Neural Network",
+    "year": 2019,
+    "openalex_id": "W3132724118",
+    "similarity": 0.847
+   }
+  ],
+  "dominant_openalex_topics": [
+   [
+    "Emotion and Mood Recognition",
+    0.966
+   ],
+   [
+    "Ethics and Social Impacts of AI",
+    0.007
+   ],
+   [
+    "Sentiment Analysis and Opinion Mining",
+    0.005
+   ]
+  ],
+  "npmi": 0.3854,
+  "stability_jaccard": 0.912,
+  "neighbors": [
+   34,
+   57,
+   7,
+   14,
+   35
+  ],
+  "neighbor_similarity": [
+   0.794,
+   0.774,
+   0.532,
+   0.53,
+   0.508
+  ]
+ }
+]

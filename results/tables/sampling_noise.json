@@ -1,0 +1,8 @@
+{
+  "noise_var": 0.03877975382932992,
+  "noise_mae_floor": 0.14823096427188406,
+  "target_var": 0.06310830802981506,
+  "noise_share_of_target_var": 0.6144952232122703,
+  "model_mae": 0.1772344945958104,
+  "median_topic_year_count_test": 61.5
+}

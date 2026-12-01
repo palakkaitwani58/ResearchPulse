@@ -1,0 +1,9 @@
+{
+  "raw_records": 42556,
+  "missing_doi_pct": 8.19,
+  "missing_title_pct": 0.01,
+  "missing_abstract_pct": 0.0,
+  "missing_full_date_pct": 0.0,
+  "jan1_date_pct": 17.78,
+  "missing_oa_topic_pct": 0.0
+}

@@ -1,0 +1,14 @@
+{
+  "raw_records": 42556,
+  "missing_title": 3,
+  "missing_abstract": 0,
+  "unparseable_year": 0,
+  "outside_year_window": 0,
+  "boilerplate_abstract": 1,
+  "abstract_too_short": 421,
+  "abstract_too_long": 13,
+  "duplicate_id": 0,
+  "duplicate_doi": 0,
+  "duplicate_title": 67,
+  "clean_records": 42051
+}
