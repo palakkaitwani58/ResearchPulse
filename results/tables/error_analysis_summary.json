@@ -1,0 +1,11 @@
+{
+  "best_model": "RandomForest",
+  "best_feature_set": "temporal+semantic",
+  "status_counts": {
+    "TN": 149,
+    "FP": 31,
+    "FN": 31,
+    "TP": 29
+  },
+  "far_threshold_sim": 0.4791333079338074
+}

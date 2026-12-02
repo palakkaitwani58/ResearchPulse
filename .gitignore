@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Secrets / local config
+.env
+*.env
+.streamlit/secrets.toml
+
+# Large / regenerable data (recreate with `python -m src.data_collection`)
+data/raw/*.jsonl
+data/processed/
+results/tables/predictions_*.parquet.bak
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/

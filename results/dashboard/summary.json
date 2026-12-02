@@ -1,0 +1,126 @@
+{
+  "collection": {
+    "source": "OpenAlex (https://openalex.org), metadata licensed CC0",
+    "endpoint": "https://api.openalex.org/works",
+    "access_date_utc": "2026-12-01T17:23:08+00:00",
+    "filters": {
+      "primary_topic.subfield.id": "1702",
+      "has_abstract": "true",
+      "language": "en",
+      "type": "article|preprint|conference-paper"
+    },
+    "years": [
+      2013,
+      2025
+    ],
+    "sample_fraction": 0.05,
+    "per_year": {
+      "2013": {
+        "population": 31272,
+        "requested": 1564,
+        "retrieved": 1564
+      },
+      "2014": {
+        "population": 32560,
+        "requested": 1628,
+        "retrieved": 1628
+      },
+      "2015": {
+        "population": 33010,
+        "requested": 1650,
+        "retrieved": 1650
+      },
+      "2016": {
+        "population": 34751,
+        "requested": 1738,
+        "retrieved": 1738
+      },
+      "2017": {
+        "population": 37642,
+        "requested": 1882,
+        "retrieved": 1882
+      },
+      "2018": {
+        "population": 45760,
+        "requested": 2288,
+        "retrieved": 2288
+      },
+      "2019": {
+        "population": 54486,
+        "requested": 2724,
+        "retrieved": 2724
+      },
+      "2020": {
+        "population": 61598,
+        "requested": 3080,
+        "retrieved": 3080
+      },
+      "2021": {
+        "population": 73435,
+        "requested": 3672,
+        "retrieved": 3672
+      },
+      "2022": {
+        "population": 78516,
+        "requested": 3926,
+        "retrieved": 3926
+      },
+      "2023": {
+        "population": 95458,
+        "requested": 4773,
+        "retrieved": 4773
+      },
+      "2024": {
+        "population": 119952,
+        "requested": 5998,
+        "retrieved": 5998
+      },
+      "2025": {
+        "population": 152661,
+        "requested": 7633,
+        "retrieved": 7633
+      }
+    },
+    "total_retrieved": 42556
+  },
+  "cleaning": {
+    "raw_records": 42556,
+    "missing_title": 3,
+    "missing_abstract": 0,
+    "unparseable_year": 0,
+    "outside_year_window": 0,
+    "boilerplate_abstract": 1,
+    "abstract_too_short": 421,
+    "abstract_too_long": 13,
+    "duplicate_id": 0,
+    "duplicate_doi": 0,
+    "duplicate_title": 67,
+    "clean_records": 42051
+  },
+  "final_topic_model": {
+    "k": 60,
+    "silhouette": 0.08066859096288681,
+    "mean_npmi": 0.20792164584653086,
+    "mean_stability_jaccard": 0.6758099641821136
+  },
+  "n_papers": 42051,
+  "years": [
+    2013,
+    2025
+  ],
+  "topic_fit_end_year": 2021,
+  "test_origins": [
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "emergence_weights": {
+    "recent_growth": 0.35,
+    "share_change": 0.3,
+    "consistency": 0.2,
+    "recent_volume": 0.15
+  },
+  "recent_window": 3
+}
